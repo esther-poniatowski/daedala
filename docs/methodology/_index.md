@@ -7,6 +7,11 @@ tags:
 
 Guides a framework from its design situation to a validated and revisable baseline.
 
+## Practical entry point
+
+- [Framework-design overview](../guide/framework-design-overview.md): guides a first design run through the complete method
+- [Worked framework-design tutorial](../guide/framework-design-tutorial.md): demonstrates the method through one small framework and revision cycle
+
 ## Method structure
 
 - [Conditional assurance and planning](obligation-graph.md): derives the method required by one design situation

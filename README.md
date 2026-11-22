@@ -22,6 +22,7 @@ Daedala provides a method that helps designers keep frameworks coherent.
 
 Daedala develops a method for designing coherent frameworks. A stratified conditional assurance-and-planning graph derives the methodological state required by each design situation. When a premise changes, the same records identify the affected warrants.
 
+The [framework-design overview](docs/guide/framework-design-overview.md) presents the method as an eight-stage route for a first design run.
 
 ### Motivation
 
@@ -66,6 +67,8 @@ The guides separate user operations from the project architecture:
 
 | Guide | Content |
 | ----- | ------- |
+| [Framework design overview](docs/guide/framework-design-overview.md) | Eight-stage route from a design problem to a revisable baseline |
+| [Worked framework-design tutorial](docs/guide/framework-design-tutorial.md) | Complete fictional example with evaluation and revision |
 | [Installation](docs/guide/installation.md) | Current source-installation procedure |
 | [Usage](docs/guide/usage.md) | Current command-line and Python diagnostics |
 | [CLI Reference](docs/guide/cli-reference.md) | Current command and global options |

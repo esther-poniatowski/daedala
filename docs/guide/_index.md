@@ -7,6 +7,11 @@ tags:
 
 Helps a reader apply Daedala or use its current software interfaces.
 
+## Framework design
+
+- [Framework-design overview](framework-design-overview.md): guides a framework from its initial situation to an accepted and revisable baseline
+- [Worked framework-design tutorial](framework-design-tutorial.md): demonstrates one complete Daedala run through a small fictional case
+
 ## Software use
 
 - [Installation](installation.md): prepares an isolated environment for the current Daedala package
