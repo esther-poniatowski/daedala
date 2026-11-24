@@ -5,12 +5,7 @@ tags:
 
 # Guides
 
-Helps a reader apply Daedala or use its current software interfaces.
-
-## Framework design
-
-- [Framework-design overview](framework-design-overview.md): guides a framework from its initial situation to an accepted and revisable baseline
-- [Worked framework-design tutorial](framework-design-tutorial.md): demonstrates one complete Daedala run through a small fictional case
+Helps a reader use Daedala's current software interfaces.
 
 ## Software use
 
