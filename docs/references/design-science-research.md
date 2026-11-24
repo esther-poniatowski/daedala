@@ -8,19 +8,27 @@ index: "[[_index]]"
 
 Design science research constructs artifacts and evaluates them against the objectives that motivated their design [hevner2004] [peffers2007].
 
-## Native method
+## Native system
 
-Hevner and colleagues describe design as an iterative build-and-evaluate process. Evaluation feedback improves both the artifact and its construction process. Their evaluation guideline requires rigorous demonstration of the artifact's utility, quality, and efficacy [hevner2004].
+**Organization.** Problem objectives govern artifact construction, demonstration exposes results, and evaluation compares those results with the objectives.
 
-Peffers and colleagues place demonstration before evaluation. Evaluation compares the objectives of a solution with results observed from artifact use or derived through an applicable evaluation method. The result may route the work back to design and development or allow it to continue [peffers2007].
+**Operation.** Design iterates through building, demonstrating, evaluating, and routing the result back to development or onward in the method [peffers2007].
 
-## Candidate contribution
+**Warrant.** Rigorous demonstration supports claims about utility, quality, and efficacy only under operational readings suited to the artifact and context [hevner2004].
 
-Daedala uses an evaluation episode to compare declared objectives and acceptance questions with observed or derived results. A discrepancy reopens the earliest failed determinant and preserves unaffected accepted material. Evaluation routes the next activity but does not assign satisfaction or baseline status.
+## Native elements relevant to Daedala
+
+**Build–evaluate iteration.** Evaluation feedback can improve both an artifact and its construction process, while observed or derived results determine whether work returns to design [hevner2004] [peffers2007]. ^build-evaluate-iteration
+
+## Daedala contributions
+
+The [lifecycle-state projection](../contributions/project-lifecycle-states.md) incorporates evaluation feedback. The [framework-evaluation contribution](../contributions/evaluate-and-revise-frameworks.md) routes discrepancies to revision.
 
 ## Limits
 
-The cited methods do not define Daedala's obligation modalities, evidence-admission profiles, satisfaction witnesses, or baseline rules. A decision to defer improvement cannot override a failed hard obligation. Utility, quality, and efficacy require operational readings for the declared situation before they can govern an evaluation.
+**Excluded responsibility.** The methods do not define Daedala's obligation modalities, evidence-admission profiles, satisfaction witnesses, or baseline rules.
+
+**Applicability boundary.** Utility, quality, and efficacy require operational readings for the declared situation before they can govern an evaluation.
 
 ## Sources
 

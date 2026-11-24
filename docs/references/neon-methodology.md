@@ -8,21 +8,31 @@ index: "[[_index]]"
 
 The NeOn methodology guides teams that build ontology networks. Projects select scenarios according to the resources and transformations available [suarez-figueroa2012].
 
-## Native method
+## Native system
 
-The nine scenarios cover three broad routes. A team can build from a specification. Alternatively, the team can transform resources for reuse or adapt an existing ontology network. Resource reuse can involve reengineering and merging. Resource reuse can also involve restructuring or localization. A glossary defines the collaborative processes. Each process guideline supplies a filling card, workflow, and examples [suarez-figueroa2012].
+**Organization.** Nine scenarios cover construction from a specification, transformation of reusable resources, and adaptation of an existing ontology network. Reuse may involve reengineering, merging, restructuring, or localization.
 
-The scenarios are not mandatory phases in one sequence. A project combines them according to its requirements, resources, and network context. This structure covers both reuse and construction without prior resources.
+**Operation.** A project combines scenarios according to its requirements, resources, and network context. Process guidelines supply filling cards, workflows, and examples rather than one mandatory sequence.
 
-## Candidate contribution
+**Output.** The selected scenarios define a situated ontology-development process that covers new construction and reuse.
 
-Daedala could adapt the scenarios into decision routes for framework construction. The first distinction would identify the available source material. Then, separate routes would govern new construction and reuse. Within the reuse route, one decision would govern merger. Other decisions would govern restructuring and localization. Each answer would activate only the relevant activities.
+## Native elements relevant to Daedala
 
-Daedala would need to redefine the reusable object. A framework may supply concepts or rules rather than ontology modules. Alternatively, a framework may supply records or procedures. Reuse would also require explicit tests for semantic and methodological compatibility.
+**Scenario routes.** Source availability and intended transformation select reusable process configurations instead of forcing every project through one lifecycle [suarez-figueroa2012]. ^scenario-routes
+
+**Reuse transformations.** Reengineering, merging, restructuring, and localization distinguish materially different operations on source resources. ^reuse-transformations
+
+## Daedala contributions
+
+The [situated-method contribution](../contributions/assemble-situated-methods.md) generalizes scenario routes and reuse transformations beyond ontology networks.
 
 ## Limits
 
-NeOn presupposes ontologies and ontology networks. Several activities operate only on semantic resources. Its scenarios do not justify a reused component or resolve conflicting source commitments. The [alignment correspondences](ontology-alignment.md) carry semantic mappings, while [competency questions](competency-questions.md) carry use requirements.
+**Scope boundary.** NeOn presupposes ontologies and ontology networks, and several activities operate only on semantic resources.
+
+**Excluded responsibility.** Its scenarios do not justify reused components or resolve conflicting source commitments.
+
+**Transformation requirement.** Daedala must redefine reusable objects to include concepts, rules, records, and procedures and must test semantic and methodological compatibility.
 
 ## Sources
 

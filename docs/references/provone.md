@@ -10,21 +10,29 @@ index: "[[_index]]"
 
 ProvONE extends W3C PROV with a model for scientific workflows. The extension connects planned workflow structure to records of completed runs [cuevas-vicenttin2016].
 
-## Native model
+## Native system
 
-The prospective model represents programs and workflow structure. Ports, channels, and data links specify interfaces. The retrospective model represents each run and its data. Relations connect a program to its execution and a workflow to its resulting trace [cuevas-vicenttin2016].
+**Organization.** The prospective model represents programs, workflow structure, ports, channels, and data links. The retrospective model represents runs and data, while relations connect programs and workflows to executions and traces.
 
-The combined model permits queries across design and execution. A user can compare workflow versions. The user can also locate the program responsible for a data product. Users can compare several runs against one workflow structure.
+**Output.** The combined model supports comparisons across workflow versions and runs and identifies the program responsible for a data product.
 
-## Candidate contribution
+**Boundary.** ProvONE assumes scientific-workflow concepts and explicit execution semantics.
 
-Daedala could adapt ProvONE when framework methods become executable workflows. The prospective graph would describe steps and data interfaces. Then, the retrospective graph would record each completed step. Separate relations would identify the input and output artifacts of that step.
+## Native elements relevant to Daedala
 
-This import requires explicit execution semantics. A human design activity does not count as a workflow run merely because a record describes it. Daedala must first specify its inputs, outputs, and occurrence. Non-executable rationale belongs in a decision record.
+**Prospective and retrospective workflow models.** Programs and data interfaces define workflow structure, while execution and data records describe completed runs [cuevas-vicenttin2016]. ^workflow-models
+
+## Daedala contributions
+
+The [plan-execution representation](../contributions/represent-plan-execution.md) applies ProvONE only to Daedala activities with declared execution semantics.
 
 ## Limits
 
-ProvONE remains a community draft rather than a standard. Its scientific workflow concepts are narrower than general framework design. Daedala should prefer PROV-O for generic provenance. ProvONE becomes relevant only when the application requires workflow structure [cuevas-vicenttin2016].
+**Maturity limit.** ProvONE remains a community draft rather than a standard.
+
+**Scope boundary.** Scientific-workflow concepts are narrower than general framework design. A human activity is not a workflow run merely because a record describes it.
+
+**Applicability.** Generic provenance should use PROV-O, while ProvONE applies only when the target requires workflow structure.
 
 ## Sources
 

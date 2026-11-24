@@ -5,7 +5,11 @@ tags:
 
 # Reference frameworks
 
-Helps designers select source material for each part of Daedala.
+Locates native source accounts used to interpret the bases of Daedala contributions.
+
+## Convention
+
+- [Reference-note template](reference-note-template.md): structures a source account from its native system through its Daedala contribution links
 
 ## Requirements and ontology engineering
 

@@ -27,12 +27,14 @@ The [axis-compatibility rule](source-appraisal.md) constrains their combinations
 
 ## Route contracts
 
+Each construction route has an entry condition, a set of required operations, and an exit condition that determines whether its responsibility is complete:
+
 | Route | Entry condition | Required operations | Exit condition |
 | --- | --- | --- | --- |
-| **New construction** | Active obligations require an object that no admitted source contribution can supply | requirements, semantic control, design-space construction, assembly | every component originates in a recorded decision |
+| **New construction** | Active obligations require an object that no admitted reference contribution can supply | requirements, semantic control, design-space construction, assembly | every component originates in a recorded decision |
 | **Revision** | One existing framework is the target | impact analysis, affected semantic and design decisions, reevaluation | the new baseline supersedes the prior baseline without hidden changes |
 | **Unchanged reuse** | An admitted contribution already satisfies its target contract | identity preservation, compatibility testing | the retained object remains within its warranted native scope |
-| **Adaptation** | A contribution requires bounded change while retaining a relation to its native construct | source appraisal, native-to-adapted mapping, conflict checks | every departure from the source is explicit |
+| **Adaptation** | A contribution requires bounded change while retaining a relation to its native basis | source appraisal, native-to-adapted mapping, conflict checks | every departure from the source is explicit |
 | **Reengineering** | A contribution's function is retained while its structure or implementation is replaced | function contract, replacement design, equivalence testing | the replacement satisfies the retained function contract |
 | **Alignment** | Distinct source systems must remain identifiable | construct correspondences and test their consequences | mappings support the declared use without silent merger |
 | **Merger** | One new object must replace distinct admitted source objects | alignment, identity decision, conflict checks, merged-object construction | the new object has explicit provenance and compatible premises |
@@ -45,7 +47,7 @@ Routes may compose only when their responsibilities remain distinct. For example
 
 ## Selection rule
 
-The method assembles route candidates from applicable fragments before selecting a route. Feasibility requires complete hard-obligation and gate coverage, available capabilities and resources, and no disqualifying conflict or risk. An authorized partial order then compares assurance, execution cost, progress toward satisficing targets, optimization criteria, and predicted risk. Cost selects among otherwise equivalent candidates. A conclusion rule records any additional tradeoff or incomparability.
+The method assembles route candidates from applicable fragments before selecting a route. Feasibility requires complete hard-obligation and gate coverage, available capabilities and resources, and no disqualifying conflict or risk. Then, an authorized partial order compares assurance, execution cost, progress toward satisficing targets, optimization criteria, and predicted risk. Cost selects among otherwise equivalent candidates. A conclusion rule records any additional tradeoff or incomparability.
 
 When uncertainty can change the preferred candidate, the method applies the [uncertainty policy](obligation-graph.md). A selected probe marks the route provisional. The route becomes confirmed only after the probe evidence is appraised and the active graph is recompiled.
 

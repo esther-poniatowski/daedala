@@ -6,23 +6,27 @@ index: "[[_index]]"
 
 # Source appraisal
 
-Source appraisal determines which evidence and reusable constructs may influence the target framework.
+The *source-appraisal operation* determines which evidence and reusable constructs may influence the target framework.
 
 ## Procedure
 
-- [ ] Identify each source and its provenance.
-- [ ] Establish the source-reading scope before making a quotation or absence claim.
-- [ ] State the source's native design problem.
-- [ ] Record the source definitions needed to interpret a candidate contribution.
-- [ ] Test the source against the target purpose, context, and acceptance questions.
-- [ ] Apply the appraisal rule defined for its evidence type.
-- [ ] Isolate the construct or operation proposed for reuse.
-- [ ] Classify the contribution across every applicable transformation axis and state its delta.
-- [ ] Record incompatible premises, unresolved questions, and conditions of use.
-- [ ] Profile the source against the governed design-question set when fixed-question synthesis is active.
-- [ ] Admit, reject, or defer the contribution before route selection or assembly.
+Source appraisal orders its actions from identifying a source to deciding whether a bounded contribution may govern later work:
+
+1. Identify each source and its provenance.
+2. Establish the source-reading scope before making a quotation or absence claim.
+3. State the source's native design problem.
+4. Record the source definitions needed to interpret a proposed contribution.
+5. Test the source against the target purpose, context, and acceptance questions.
+6. Apply the appraisal rule defined for its evidence type.
+7. Isolate the construct or operation proposed for reuse.
+8. Classify the contribution across every applicable transformation axis, and state its transformation delta.
+9. Record incompatible premises, unresolved questions, and conditions of use.
+10. When fixed-question synthesis is active, profile the source against the governed design-question set.
+11. Admit, reject, or defer the contribution before route selection or assembly.
 
 ## Evidence-admission profile
+
+The *evidence-admission profile* defines how one evidence type is appraised through these fields:
 
 | Field | Admission determinant |
 | --- | --- |
@@ -35,6 +39,8 @@ Source appraisal determines which evidence and reusable constructs may influence
 | **Exclusions** | identifies uses that the evidence cannot warrant |
 
 ## Evidence-instance record
+
+The *evidence-instance record* applies one admission profile to one exact evidence item through these fields:
 
 | Field | Admission determinant |
 | --- | --- |
@@ -55,11 +61,13 @@ The responsible authority must declare which components constitute the complete 
 
 ## Source-discovery record
 
-This record specializes the [discovery protocol](discovery-control.md) for candidate sources. Its target scope states the governed design questions and source classes. Its execution log records search strings, databases or channels, dates, selection decisions, and inaccessible sources. The resulting coverage judgment remains bounded by the selected search tradition.
+Source discovery uses a [discovery protocol and execution](discovery-control.md) for candidate sources. The protocol's target scope identifies the governed design questions and source classes. The execution log records search strings, databases or channels, dates, selection decisions, and inaccessible sources. The source-discovery record references the execution and adds only the governed design-question set and the source-class representation requirements. Its coverage status is derived from the execution verdict and remains bounded by the selected search tradition.
 
 ## Source-coverage profile
 
-A source-coverage profile maps one source version to one versioned design-question set. It records what the source states; it does not admit the statement as true.
+A source-coverage profile maps one source version to one versioned design-question set. It records what the source states without admitting the statement as true.
+
+The profile defines its scope, depth, and governed entries through these fields:
 
 | Field | Mapping determinant |
 | --- | --- |
@@ -72,7 +80,7 @@ A source-coverage profile maps one source version to one versioned design-questi
 | **Residue** | records source elements that answer no governed question |
 | **Depth rule** | states the count threshold and projection that distinguish a full profile from a short profile |
 | **Depth** | records full or short under the declared depth rule |
-| **Authority and status** | identifies who accepts, blocks, or reopens the mapping |
+| **Authority and status** | references the typed assignment that accepts, blocks, or reopens the mapping and records the resulting status |
 | **Reopening condition** | identifies a source or question-set change that makes the profile stale |
 
 | Question-entry field | Mapping determinant |
@@ -86,13 +94,15 @@ A source-coverage profile maps one source version to one versioned design-questi
 | **Primary elements** | identifies source elements stored under this question |
 | **Cross-links** | references elements stored under another primary question |
 
-Each source element has one primary owning question. Other entries link to that element instead of copying it. `Not addressed` requires a warranted absence claim for its stated reading scope. If the reading scope cannot support any required coverage form, the entry status is `blocked` and the coverage form remains unset.
+Each source element has one primary owning question. Other entries link to that element instead of copying it. `Not addressed` requires a warranted absence claim for its stated reading scope. If the reading scope supports none of the required coverage forms, then the entry status is `blocked` and the coverage form remains unset.
 
 The profile sends unresolved term collisions to [semantic control](semantic-control.md), profile content to [criterion discovery](design-decisions.md), and residues from all profiles to the synthesis operation below. A residue is an unmatched finding, not a derived theme. The synthesis operation alone derives a new theme and reopens the question set or criterion set when that theme changes either set. Whether evidence admission filters residues before theme derivation remains open and must be declared by the synthesis authority.
 
-The numeric depth threshold, the treatment of `partly addressed` in that threshold, and the field projection for a short profile remain open. The method also leaves open how the authority selects a primary owner when one source element gives an inseparable answer to several questions. Each project must declare these rules before assigning profile depth or element ownership.
+Four profile rules remain open: the numeric depth threshold, the treatment of `partly addressed` in that threshold, the field projection for a short profile, and the selection of a primary owning question when one source element gives an inseparable answer to several questions. Each project must declare these rules before assigning profile depth or element ownership.
 
 ## Evidence verdict
+
+The evidence verdict records the result of applying the profile's admission rule to one evidence instance:
 
 | Verdict | Reading rule |
 | --- | --- |
@@ -101,29 +111,27 @@ The numeric depth threshold, the treatment of `partly addressed` in that thresho
 | **Blocked** | a missing input prevents appraisal |
 | **Deferred** | a named condition postpones appraisal |
 
-## Source-contribution record
+## Reference-contribution record
+
+The *reference-contribution record* is the canonical contract for every independently governed Daedala contribution. Each native basis remains a source element, while the record governs the transformed operation or resource. Its fields preserve the native bases, target transformation, compatibility conditions, and admission state. ^source-contribution-record
 
 | Field | Reuse determinant |
 | --- | --- |
-| **Source identity** | fixes the authoritative source and version |
-| **Native purpose** | states the problem that the source addresses |
-| **Native construct** | identifies the candidate object or operation under its source definition |
+| **Contribution identity** | names the contribution by the Daedala operation or resource that it supplies |
+| **Native bases** | references every native element on which the contribution builds, across all source identities and versions |
 | **Target use** | identifies the Daedala use that may require the contribution |
-| **Evidence appraisal** | references the admission profile and appraisal result |
-| **Native object type** | distinguishes constructs, operations, evidence, and representational resources |
+| **Evidence appraisals** | references the admission profile and appraisal result for every native basis |
 | **Contribution role** | distinguishes a structural input, method fragment, evidence item, or representational resource |
-| **Identity policy** | selects preservation, correspondence, or replacement of source identity |
-| **Structural change** | selects unchanged reuse, adaptation, reengineering, or restructuring |
-| **Contextual change** | records localization or another change of operating context |
+| **Applicability** | states the situations in which the contribution may govern the target use |
+| **Basis transformations** | records the identity policy, structural change, contextual change, evidence role, and transformation delta for each native basis |
 | **Combination operation** | selects none, alignment, merger, or synthesis with other contributions |
-| **Evidence role** | states whether the contribution supports, challenges, or does not govern a claim |
-| **Transformation delta** | states every change across the applicable transformation axes |
 | **Compatibility conditions** | states the premises that must hold with other contributions |
 | **Status** | applies the [object status](change-control.md) to the contribution |
+| **Reopening condition** | identifies a source, target, evidence, or compatibility change that invalidates the current status |
 
 ## Axis compatibility
 
-The identity policy and combination operation obey these constraints:
+The identity policy for each native basis and the combination operation obey these constraints:
 
 | Combination operation | Admissible identity policy |
 | --- | --- |
@@ -136,7 +144,7 @@ Unchanged reuse requires identity preservation. A contradictory axis combination
 
 ## Selection rule
 
-A familiar or comprehensive source receives no priority by reputation alone. The source must address the target use. Every cited evidence item must have an `Admitted` verdict. The project must also be able to evaluate the delta between the native and target contribution.
+A familiar or comprehensive source receives no priority by reputation alone. The source must address the target use, every cited evidence item must have an `Admitted` verdict, and the project must be able to evaluate the delta between each native basis and the reference contribution.
 
 ## Synthesis rule
 

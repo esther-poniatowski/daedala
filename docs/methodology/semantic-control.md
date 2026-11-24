@@ -6,22 +6,26 @@ index: "[[_index]]"
 
 # Semantic control
 
-Semantic control establishes the meanings needed to compare, adapt, or combine framework components.
+The *semantic-control operation* establishes the meanings needed to compare, adapt, or combine framework components.
 
 ## Procedure
 
-- [ ] Delimit the subject field and terminology's decision role.
-- [ ] Inventory candidate concepts independently of their labels.
-- [ ] Record defining characteristics and relations for each admitted concept.
-- [ ] Assign preferred, admitted, and deprecated designations.
-- [ ] Compare imported definitions with the target definitions.
-- [ ] Import unresolved term collisions from accepted source-coverage profiles.
-- [ ] Record correspondences between distinct source objects before any merger.
-- [ ] Test each correspondence against its intended use and consequences.
-- [ ] Resolve every collision that can change an acceptance answer or design decision.
-- [ ] Use a reversible semantic probe when an unresolved meaning can change route selection.
+Semantic control orders its actions from identifying concepts to testing their use in a decision:
+
+1. Delimit the subject field and state the decision role of its terminology.
+2. Inventory candidate concepts independently of their labels.
+3. Record defining characteristics and relations for each admitted concept.
+4. Assign preferred, admitted, and deprecated designations.
+5. Compare imported definitions with the target definitions.
+6. Import unresolved term collisions from accepted source-coverage profiles.
+7. Record correspondences between distinct source objects before any merger.
+8. Test each correspondence against its intended use and consequences.
+9. Resolve every collision that can change an acceptance answer or design decision.
+10. When an unresolved meaning can change route selection, use a reversible semantic probe.
 
 ## Term record
+
+The *term record* governs one concept and the designations used to refer to it through these fields:
 
 | Field | Decision determinant |
 | --- | --- |
@@ -36,6 +40,8 @@ Semantic control establishes the meanings needed to compare, adapt, or combine f
 
 ## Correspondence record
 
+The *correspondence record* relates two distinct source objects without merging their identities through these fields:
+
 | Field | Decision determinant |
 | --- | --- |
 | **Source objects** | identifies both endpoints without merging them |
@@ -47,6 +53,8 @@ Semantic control establishes the meanings needed to compare, adapt, or combine f
 
 ## Correspondence relations
 
+The correspondence relation states how the meanings of two source objects compare in one scope:
+
 | Relation | Reading rule |
 | --- | --- |
 | **Equivalence** | both source objects have the same meaning in the stated scope |
@@ -57,7 +65,7 @@ Semantic control establishes the meanings needed to compare, adapt, or combine f
 
 ## Merge rule
 
-Two source objects may merge only after their correspondence and definitions are compatible for the declared use. Their scopes and premises must also be compatible. A common label never establishes compatibility.
+Two source objects may merge only after their correspondence, definitions, scopes, and premises are compatible for the declared use. A common label never establishes compatibility.
 
 A semantic probe tests a discriminating interpretation without committing the framework to a merger. Its result remains provisional until its evidence is appraised and the active route is recompiled.
 

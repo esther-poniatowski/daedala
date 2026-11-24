@@ -49,6 +49,13 @@ references/_index
 
 ```{toctree}
 :maxdepth: 1
+:caption: Reference contributions
+
+contributions/_index
+```
+
+```{toctree}
+:maxdepth: 1
 :caption: Architecture decision template
 
 adr/adr-template

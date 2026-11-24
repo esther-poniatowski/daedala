@@ -10,21 +10,29 @@ index: "[[_index]]"
 
 Multiple-criteria decision analysis (MCDA) compares alternatives whose consequences matter along several objectives or criteria [keeney1993] [roy1968].
 
-## Native method
+## Native system
 
-Multiattribute value and utility approaches elicit a decision maker's preferences and represent authorized tradeoffs among objectives. Their aggregation rules require substantive assumptions about value scales, preferential independence, and compensation [keeney1993].
+**Organization.** Multiattribute value and utility approaches aggregate authorized tradeoffs under assumptions about scales, preferential independence, and compensation. Outranking approaches use concordance and discordance to test whether one alternative is at least as good as another.
 
-Outranking approaches instead test whether the evidence is sufficient to assert that one alternative is at least as good as another. Concordance and discordance rules can preserve incomparability and can prevent a severe disadvantage on one criterion from disappearing inside a total score [roy1968].
+**Operation.** The decision authority selects a preference model, supplies its assumptions, and applies the resulting comparison rule to assessed alternatives.
 
-## Candidate contribution
+**Output.** The method produces a ranking, choice, partial order, or incomparability relation under the selected model.
 
-Daedala first removes candidates that violate hard obligations. It then compares feasible candidates through an authorized partial order. The default comparison preserves incomparability and permits dominance or outranking only under a declared rule. A compensatory value or utility model is valid only when its authority and assumptions are explicit.
+**Boundary.** The comparison presupposes admissible alternatives, criteria, assessments, and preference assumptions.
 
-Criterion records also separate the operational reading of a property from the evidence supporting each option assessment.
+## Native elements relevant to Daedala
+
+**Preference structures.** Value, utility, dominance, and outranking rules encode different assumptions about tradeoffs, compensation, ties, and incomparability [keeney1993] [roy1968]. ^preference-structures
+
+## Daedala contributions
+
+The [design-rationale contribution](../contributions/record-design-rationale.md) preserves authorized criterion relations. The [route-comparison contribution](../contributions/compare-feasible-routes.md) applies preference rules only after feasibility.
 
 ## Limits
 
-MCDA does not establish feasibility, evidence validity, or satisfaction of an obligation. No aggregation rule may compensate for a failed hard obligation. Daedala imports no fixed ELECTRE variant or threshold semantics by default.
+**Excluded responsibility.** MCDA does not establish feasibility, evidence validity, or satisfaction of an obligation.
+
+**Import boundary.** Daedala imports no fixed ELECTRE variant or threshold semantics, and no aggregation may compensate for a failed hard obligation.
 
 ## Sources
 

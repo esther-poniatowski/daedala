@@ -8,21 +8,29 @@ index: "[[_index]]"
 
 METHONTOLOGY organizes ontology construction as an evolving lifecycle. The methodology assigns techniques and deliverables to explicit activities [fernandez-lopez1997].
 
-## Native method
+## Native system
 
-The methodology distinguishes project activities from the lifecycle that orders them. Development moves from specification and conceptualization to formalization. Implementation and maintenance follow. Knowledge acquisition and integration support several states. Evaluation and documentation provide further support. An evolving prototype permits a return to an earlier state after evaluation exposes a defective definition [fernandez-lopez1997].
+**Organization.** Specification, conceptualization, formalization, implementation, and maintenance form the development lifecycle. Knowledge acquisition, integration, evaluation, documentation, planning, control, quality assurance, and configuration management support that lifecycle.
 
-Planning, control, and quality assurance govern the work. Configuration management preserves the products of that work. The resulting deliverables make the process inspectable beyond its final ontology.
+**Operation.** An evolving prototype permits a return to an earlier state when evaluation exposes a defective definition.
 
-## Candidate contribution
+**Output.** Explicit deliverables and configuration management make the construction process inspectable beyond the final ontology.
 
-Daedala could use the lifecycle distinction to separate framework products from production activities. Maintenance activities would remain separate as well. The evolving-prototype model permits a changed premise to reopen an earlier state. The affected state may be specification, conceptualization, or evaluation.
+## Native elements relevant to Daedala
 
-Daedala would need deliverables that apply beyond ontologies. Ontology specification, conceptualization, and formalization cannot govern every method or argument system unchanged. Daedala must first define the artifact produced at each lifecycle state.
+**Evolving lifecycle.** Development and support activities produce inspectable deliverables, while evaluation can return the evolving prototype to an earlier state [fernandez-lopez1997]. ^evolving-lifecycle
+
+## Daedala contributions
+
+The [lifecycle-state contribution](../contributions/project-lifecycle-states.md) generalizes the evolving lifecycle beyond ontology artifacts.
 
 ## Limits
 
-METHONTOLOGY addresses ontologies and gives limited guidance for choosing among incompatible design alternatives. The methodology supplies a process backbone. METHONTOLOGY does not replace requirements tests or design rationale. Evidence synthesis also remains separate. The broad activity inventory may be excessive for a small framework unless Daedala defines a situational subset.
+**Scope boundary.** Ontology-specific states and deliverables cannot govern every framework unchanged.
+
+**Excluded responsibility.** The methodology gives limited guidance for incompatible alternatives and does not replace requirements tests, design rationale, or evidence synthesis.
+
+**Tailoring risk.** Its broad activity inventory may be excessive unless the situation selects a justified subset.
 
 ## Sources
 

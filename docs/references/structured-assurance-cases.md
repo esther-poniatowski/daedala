@@ -10,21 +10,27 @@ index: "[[_index]]"
 
 The Structured Assurance Case Metamodel (SACM) represents claims, argument structures, evidence, and their relations in a common assurance-case model [omg2023].
 
-## Native method
+## Native system
 
-An assurance case communicates why available evidence supports claims about a system or another subject. SACM separates argumentation from evidence and terminology. Its metamodel represents claims, asserted relations, artifacts, and the bindings needed to exchange structured cases [omg2023].
+**Organization.** The metamodel separates claims, asserted argument relations, evidence artifacts, terminology, and bindings for exchanging structured assurance cases.
 
-The structure makes inferential dependencies inspectable. A claim can expose its supporting argument and cited evidence without treating the evidence item, the inference, and the conclusion as one object.
+**Output.** A structured assurance case exposes inferential dependencies without treating evidence, inference, and conclusion as one object.
 
-## Candidate contribution
+**Boundary.** The metamodel represents an assurance argument but does not decide its truth or the admissibility of its evidence.
 
-Daedala uses this separation in its epistemic and evaluation strata. Claims, argument rules, evidence, and satisfaction witnesses remain distinct records. Assurance structure also motivates an explicit validation status for each argument rule.
+## Native elements relevant to Daedala
 
-SACM is an optional representation. A linked set of human-readable records is sufficient when it preserves the same functional distinctions.
+**Assurance-case separation.** Claims, argument relations, evidence artifacts, and terminology retain distinct identities in the assurance structure [omg2023]. ^assurance-case-separation
+
+## Daedala contributions
+
+The [assurance-dependency contribution](../contributions/preserve-assurance-dependencies.md) preserves this functional separation without requiring SACM encoding. The [framework-evaluation contribution](../contributions/evaluate-and-revise-frameworks.md) uses the same separation for evaluation evidence and verdicts.
 
 ## Limits
 
-SACM does not decide whether a claim is true, whether evidence is admissible, which design route should be chosen, or whether Daedala may accept a baseline. Those decisions remain governed by Daedala's authorities and rules.
+**Excluded responsibility.** SACM does not decide whether a claim is true, whether evidence is admissible, which route should be chosen, or whether a baseline may be accepted.
+
+**Representation boundary.** SACM is optional. Linked human-readable records conform when they preserve the functional distinctions.
 
 ## Sources
 

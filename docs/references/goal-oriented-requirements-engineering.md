@@ -11,21 +11,33 @@ index: "[[_index]]"
 
 Goal-oriented requirements engineering derives operational requirements from higher-level goals and assigns the resulting responsibilities to agents [dardenne1993] [vanlamsweerde2000].
 
-## Native method
+## Native system
 
-The KAOS approach represents goals, agents, actions, entities, and events in a requirements model. Refinement relates a higher-level goal to subgoals until individual agents can assume operational responsibilities. Alternative refinements expose design choices [dardenne1993].
+**Organization.** A requirements model relates goals, agents, actions, entities, and events. The *refinement operation* connects higher-level goals to subgoals, operational requirements, and responsible agents. The *obstacle relation* connects exceptional behavior or domain conditions to the goals and assumptions that they can defeat.
 
-Obstacle analysis searches for exceptional behaviors and domain conditions that can defeat goals or assumptions. The resulting conflicts and obstacles prompt revised requirements, mitigations, or changed responsibility assignments [vanlamsweerde2000].
+**Operation.** The refinement operation continues until agents can assume operational responsibilities. Alternative refinements expose design choices. When obstacle analysis identifies a condition that can defeat a goal or assumption, it prompts a revised requirement, mitigation, or responsibility assignment [dardenne1993] [vanlamsweerde2000].
 
-## Candidate contribution
+**Output.** The method produces a requirements model with refined goals, operational requirements, responsibility assignments, and recorded obstacle resolutions.
 
-Daedala uses goal refinement to derive operational responsibilities from active normative properties. Obstacle and conflict analysis supports activation conditions, infeasibility records, and reopening conditions. The import also supports explicit responsibility assignment during framework assembly.
+**Boundary.** The native method concerns an envisioned system and its environment. It does not supply Daedala governance or evidence admission.
 
-Daedala maps a source goal to a hard obligation or a satisficing objective before using it. Optimization criteria remain a separate preference object.
+## Native elements relevant to Daedala
+
+**Goal refinement.** The native *goal-refinement operation* decomposes higher-level goals into subgoals and operational requirements until responsibility can be assigned. Alternative refinements expose design choices [dardenne1993]. ^goal-refinement
+
+**Responsibility assignment.** Operational requirements are assigned to agents that can discharge them under the requirements model [dardenne1993]. ^responsibility-assignment
+
+**Obstacle handling.** Exceptional behavior and domain conditions that defeat goals or assumptions prompt conflict analysis, mitigation, or revised requirements [vanlamsweerde2000]. ^obstacle-handling
+
+## Daedala contributions
+
+The [design-situation contribution](../contributions/frame-governed-design-situations.md) uses responsibility assignment and obstacle handling without importing governance authority. The [acceptance-question contribution](../contributions/derive-acceptance-questions.md) uses goal refinement.
 
 ## Limits
 
-Goal-oriented requirements engineering does not admit evidence, select a method route, or accept a baseline. Daedala also does not assume that the framework is a software system or that every goal has one fixed formal encoding.
+**Excluded responsibility.** The method does not admit evidence, select a Daedala method route, or accept a baseline.
+
+**Transformation boundary.** Daedala does not assume that a framework is a software system or that every normative property has one fixed formal encoding.
 
 ## Sources
 

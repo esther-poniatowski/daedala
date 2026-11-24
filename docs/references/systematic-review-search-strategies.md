@@ -8,19 +8,29 @@ index: "[[_index]]"
 
 Systematic-review search methods relate a declared search purpose to a reproducible protocol, a stopping rationale, and a bounded coverage claim [kitchenham2007] [booth2016].
 
-## Native method
+## Native system
 
-Kitchenham and Charters require a predefined review protocol. The protocol records the search strategy, resources, study-selection criteria, quality procedures, data extraction, and synthesis. Their search guidance aims to find as many relevant primary studies as possible through documented, iterative searches across several sources [kitchenham2007].
+**Organization.** A predefined protocol relates search strategy, sources, selection criteria, quality procedures, extraction, synthesis, and stopping evidence. Comprehensive and purposive traditions license different coverage conclusions.
 
-Booth distinguishes comprehensive or exhaustive searching from purposive searching in qualitative synthesis. Purposive searching may stop under a saturation rationale, but the reviewer cannot infer that another study would add no important insight. A non-comprehensive sample must be justified, matched to the synthesis method, and described transparently [booth2016].
+**Operation.** Protocol-bounded exhaustive searching iterates across declared sources to find relevant studies. Purposive searching selects for conceptual variation and may stop under a saturation rationale matched to the synthesis method.
 
-## Candidate contribution
+**Warrant.** Exhaustive searching supports completeness only within its declared and accessible search space. A purposive stop supports the observed saturation result but not the claim that another study would add no important insight [booth2016].
 
-Daedala separates protocol-bounded exhaustive discovery from purposive discovery with a saturation stop. Each discovery record names its tradition, stopping evidence, residual uncertainty, and admissible conclusion. The distinction applies to governed searches for sources and can be specialized for other discovery tasks only when their selection and stopping rules are stated.
+## Native elements relevant to Daedala
+
+**Protocol-bounded discovery.** A predefined protocol records the search and selection operations required to support a bounded evidence-coverage conclusion [kitchenham2007]. ^protocol-bounded-discovery
+
+**Purposive saturation.** A transparent purposive sample may stop under a synthesis-specific novelty rationale without licensing exhaustive coverage [booth2016]. ^purposive-saturation
+
+## Daedala contributions
+
+The [coverage-bounding contribution](../contributions/bound-discovery-coverage.md) separates protocols from executions and preserves the conclusion licensed by each tradition. The [evidence-led synthesis contribution](../contributions/synthesize-frameworks-from-evidence.md) uses protocol-bounded source discovery.
 
 ## Limits
 
-The methods govern evidence discovery rather than the truth of discovered claims. Exhaustive search remains bounded by the declared protocol and accessible sources. Saturation warrants an observed novelty stop under a synthesis purpose; it does not warrant exhaustive coverage. The sources do not establish one search protocol for stakeholder elicitation or design-criterion discovery.
+**Excluded responsibility.** The methods govern evidence discovery rather than the truth of discovered claims.
+
+**Transfer boundary.** The sources do not establish a protocol for stakeholder, use, or criterion discovery. Each transfer requires validated population or object classes, representation rules, elicitation channels, and omission detection.
 
 ## Sources
 

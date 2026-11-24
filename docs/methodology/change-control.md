@@ -6,9 +6,11 @@ index: "[[_index]]"
 
 # Change control
 
-Change control converts a revision into an explicit impact set and reopens only the objects whose applicable warrant may have changed.
+The *change-control operation* converts a revision into an explicit [impact set](glossary.md#impact-set) and reopens only the objects whose applicable warrant may have changed.
 
 ## Object status
+
+An [*object status*](glossary.md#object-status) records how a method record or framework object currently participates in the accepted design state:
 
 | Status | Reading rule |
 | --- | --- |
@@ -23,19 +25,23 @@ Object status governs method records and framework objects. The lifecycle uses a
 
 ## Impact procedure
 
-- [ ] Complete the change record.
-- [ ] Recompute every affected activation rule.
-- [ ] Traverse the structural dependency closure without filtering inactive clauses.
-- [ ] Audit every required relation class for registered immediate dependency edges.
-- [ ] Classify active descendants as `unaffected`, `review-required`, or `reopened`.
-- [ ] Classify inactive descendants as `current` or `latently-stale`.
-- [ ] Reopen every gate whose determinant may have changed.
-- [ ] Reevaluate reopened objects in dependency order.
-- [ ] Preserve accepted objects outside the impact set.
-- [ ] Verify stored prerequisite versions before every dormant object reactivates.
-- [ ] Accept a new baseline only after the revision gate passes.
+The impact procedure follows the dependency path from the changed object to a new baseline decision:
+
+1. Complete the change record.
+2. Recompute every affected activation rule.
+3. Traverse the structural dependency closure without filtering inactive clauses.
+4. Audit every required relation class for registered immediate dependency edges.
+5. Classify active descendants as `unaffected`, `review-required`, or `reopened`.
+6. Classify inactive descendants as `current` or `latently-stale`.
+7. Reopen every gate whose determinant may have changed.
+8. Reevaluate reopened objects in dependency order.
+9. Preserve accepted objects outside the impact set.
+10. Verify stored prerequisite versions before every dormant object reactivates.
+11. Accept a new baseline only after the revision gate passes.
 
 ## Change record
+
+The *change record* identifies the revised object and preserves the previous and proposed values through these fields:
 
 | Field | Impact determinant |
 | --- | --- |
@@ -47,6 +53,8 @@ Object status governs method records and framework objects. The lifecycle uses a
 | **Date** | locates the change in the baseline history |
 
 ## Dependency-clause record
+
+The *dependency-clause record* states how prerequisite objects affect one relying object through these fields:
 
 | Field | Impact determinant |
 | --- | --- |
@@ -62,6 +70,8 @@ Object status governs method records and framework objects. The lifecycle uses a
 
 ## Dependency kinds
 
+The dependency kind determines which property of the relying object may change when a prerequisite changes:
+
 | Kind | Reading rule |
 | --- | --- |
 | **Meaning** | the relying object's interpretation uses the prerequisites' definitions |
@@ -71,6 +81,8 @@ Object status governs method records and framework objects. The lifecycle uses a
 
 ## Dependency-completeness audit
 
+The *dependency-completeness audit* tests whether the baseline candidate registers every immediate load-bearing dependency in its declared scope:
+
 | Field | Completeness determinant |
 | --- | --- |
 | **Audit identity and version** | preserves the audit across baseline revisions |
@@ -78,7 +90,7 @@ Object status governs method records and framework objects. The lifecycle uses a
 | **Relation classes reviewed** | records coverage of every class required by the canonical dependency-completeness invariant |
 | **Coverage evidence** | records how each relation class was searched against the current records |
 | **Unresolved omissions** | identifies every missing or disputed immediate edge |
-| **Completeness authority** | identifies who adjudicates the audit |
+| **Completeness authority** | references the typed assignment that adjudicates the audit |
 | **Verdict** | records `complete` or `blocked` state |
 | **Reopening condition** | identifies changes that invalidate the audit |
 
@@ -86,9 +98,11 @@ A `complete` verdict requires every immediate load-bearing edge in the audit sco
 
 ## Provenance and rationale
 
-Provenance records an artifact's origin and responsible agent. Provenance also records derivation and change. Rationale records the reasons for selecting an option. Change control requires both records and never substitutes one for the other.
+Provenance records an artifact's origin, responsible agent, derivation, and change history. Rationale instead records the reasons for selecting an option. Change control requires both records and never substitutes one for the other.
 
 ## Baseline record
+
+The *baseline record* preserves one accepted framework version and the decision state that warrants its acceptance through these fields:
 
 | Field | Acceptance determinant |
 | --- | --- |
@@ -101,9 +115,9 @@ Provenance records an artifact's origin and responsible agent. Provenance also r
 | **Compiled gate set** | identifies the active gate-set version used for acceptance |
 | **Active gate results** | records each gate's identity and version, modality, activation result, verdict, evidence, authority, and waiver |
 | **Dependency-completeness audit** | references the current complete audit for this baseline candidate |
-| **Unmet satisficing objectives** | records each bounded deficit, consequence, risk, mitigation, owner, expiry, authority, and reopening condition |
+| **Unmet satisficing objectives** | records each bounded deficit, consequence, risk, mitigation, monitoring role, expiry, authority, and reopening condition |
 | **Optimization status** | records Pareto status and residual route-search uncertainty |
-| **Acceptance authority** | identifies who accepted the baseline |
+| **Acceptance-authority assignment** | references the typed assignment whose role accepted the baseline |
 | **Acceptance date** | locates acceptance in the baseline history |
 | **Prior baseline** | identifies the baseline superseded by this version |
 

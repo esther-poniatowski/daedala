@@ -6,7 +6,7 @@ index: "[[_index]]"
 
 # Design decisions
 
-Design decisions convert genuine alternatives into traceable selections without hiding rejected or deferred options.
+The *design-decision operation* converts genuine alternatives into traceable selections without hiding rejected or deferred options.
 
 ## Admission rule
 
@@ -21,6 +21,8 @@ The project must revise this threshold when material choices escape the record.
 
 ## Design-question topology
 
+The *design-question topology* distinguishes prerequisites, mutually dependent choices, and exposition order through these fields:
+
 | Field | Topology determinant |
 | --- | --- |
 | **Question** | states the genuine choice whose alternatives change a governed property |
@@ -29,7 +31,7 @@ The project must revise this threshold when material choices escape the record.
 | **Decision prerequisites** | identifies questions that must be decided before this question or group |
 | **Joint-decision group** | identifies mutually presupposing questions decided as one configuration |
 | **Exposition order** | orders the explanation of group members without creating a decision dependency |
-| **Authority and status** | identifies who accepts, blocks, or reopens the topology |
+| **Authority and status** | references the typed assignment that accepts, blocks, or reopens the topology and records the resulting status |
 
 A joint-decision group contains design questions that mutually presuppose one another. External prerequisites determine when the group may be decided. Relations among group members determine exposition only and cannot create a sequence of separate decisions. The group does not merge the questions or add inference rules to the five [assurance strata](obligation-graph.md).
 
@@ -37,22 +39,26 @@ The method does not yet define whether an authority declares joint-decision grou
 
 ## Procedure
 
-- [ ] State the design question and the boundary of the choice.
-- [ ] Enumerate admissible options before selecting one.
-- [ ] Construct dimensions when several independent choices form a configuration space.
-- [ ] Exclude combinations with demonstrated pairwise or higher-order conflicts.
-- [ ] Appraise each evidence instance used for criterion work and adjudicate each source claim proposed to warrant admission.
-- [ ] Discover criteria across the governed properties, affected perspectives, appraised sources, source-coverage profiles, and applicable constraints.
-- [ ] Record a [discovery protocol](discovery-control.md), including its search tradition, stopping evidence, and residual uncertainty.
-- [ ] Review criterion coverage before assessing options.
-- [ ] Validate and admit or reject each criterion against its governing property, applicability, provenance, and conflicts.
-- [ ] Record the evidence or explicit premise supporting each assessment.
-- [ ] Compare every feasible admitted option under the same applicable criteria.
-- [ ] Derive dominance, outranking, or incomparability through the declared comparison rules.
-- [ ] State the conclusion rule that converts assessments into a decision.
-- [ ] Select, reject, or defer each option and record the rationale.
+The decision procedure orders discovery, admission, assessment, and selection by their prerequisites:
+
+1. State the design question and the boundary of the choice.
+2. Enumerate admissible options before selecting one.
+3. When several independent choices form a configuration space, construct the dimensions of that space.
+4. Exclude combinations with demonstrated pairwise or higher-order conflicts.
+5. Appraise each evidence instance used for criterion work, and adjudicate each source claim proposed to warrant admission.
+6. Discover criteria across the governed properties, affected perspectives, appraised sources, source-coverage profiles, and applicable constraints.
+7. Define and execute a [discovery protocol](discovery-control.md), then record its stopping evidence and residual uncertainty.
+8. Review criterion coverage before assessing options.
+9. Validate and admit or reject each criterion against its governing property, applicability, provenance, and conflicts.
+10. Record the evidence or explicit premise supporting each assessment.
+11. Compare every feasible admitted option under the same applicable criteria.
+12. Derive dominance, outranking, or incomparability through the declared comparison rules.
+13. State the conclusion rule that converts assessments into a decision.
+14. Select, reject, or defer each option, and record the rationale.
 
 ## Decision record
+
+The *decision record* preserves one situated choice through these fields:
 
 | Field | Decision determinant |
 | --- | --- |
@@ -67,6 +73,8 @@ The method does not yet define whether an authority declares joint-decision grou
 | **Reopening condition** | identifies a change that invalidates the decision |
 
 ## Criterion record
+
+The *criterion record* defines how one relevant property affects a decision through these fields:
 
 | Field | Decision determinant |
 | --- | --- |
@@ -83,26 +91,21 @@ Criterion discovery may consider open, defeated, or blocked source claims so tha
 
 ## Criterion-set record
 
-This record specializes the [discovery protocol](discovery-control.md) for criteria that can change the governed decision.
+This record binds a [discovery execution](discovery-control.md) to the criteria that can change one governed decision. The execution owns the protocol version, search state, stopping evidence, residual uncertainty, authority assignment, and verdict.
 
 | Field | Coverage determinant |
 | --- | --- |
 | **Governed decision** | identifies the comparison that the set must support |
-| **Protocol version** | identifies the governing discovery protocol |
-| **Search tradition** | selects the stopping rule and admissible coverage conclusion |
-| **Discovery scope** | bounds the situations, alternatives, and properties searched |
-| **Sources and perspectives** | identifies the authorities, evidence, and affected viewpoints examined |
-| **Discovery procedure** | states how candidate criteria were elicited and screened |
-| **Stopping rule** | states the tradition-specific bounded condition that ends discovery |
-| **Stopping evidence** | records the execution facts that satisfy the stopping rule |
-| **Unresolved criterion classes** | records classes that remain unsearched, disputed, or unknown |
-| **Residual uncertainty** | states how an omitted criterion could change the decision |
-| **Coverage authority** | identifies who accepts or blocks the coverage judgment |
-| **Coverage status** | records open, accepted, or blocked state |
+| **Criterion-set identity and version** | identifies the fixed set assessed for coverage |
+| **Discovery-execution reference** | identifies the protocol-bound execution that produced the candidate set and coverage evidence |
+| **Criterion-class requirements** | states which governed properties, affected perspectives, and source classes require representation |
+| **Coverage status** | derives `open`, `accepted`, or `blocked` from the execution verdict and criterion-class requirements |
 
-An accepted coverage status warrants comparison only within the declared scope and stopping rule. A late criterion reopens an earlier comparison when it can change feasibility, preference, or an assessment warrant. A criterion whose applicability is confined to choices within a confirmed route remains route-local.
+An accepted coverage status warrants comparison only within the protocol scope, stopping rule, and represented criterion classes. If a late criterion can change feasibility, preference, or an assessment warrant, then it reopens the earlier comparison. If a criterion applies only to choices within a confirmed route, then it remains route-local.
 
 ## Option-assessment record
+
+The *option-assessment record* applies one criterion to one option through these fields:
 
 | Field | Decision determinant |
 | --- | --- |
@@ -114,6 +117,8 @@ An accepted coverage status warrants comparison only within the declared scope a
 
 ## Option record
 
+The *option record* identifies one candidate answer and its current decision state through these fields:
+
 | Field | Decision determinant |
 | --- | --- |
 | **Option** | identifies one candidate answer |
@@ -122,6 +127,8 @@ An accepted coverage status warrants comparison only within the declared scope a
 | **Status** | applies one authoritative option status |
 
 ## Decision effects
+
+The decision effect states how the property observed in an assessment changes feasibility or preference:
 
 | Effect | Reading rule |
 | --- | --- |
@@ -138,6 +145,8 @@ Configuration selection treats each [joint-decision group](#design-question-topo
 
 ## Conflict record
 
+The *conflict record* identifies the incompatible participants, the obligation at risk, and the decision required to remove the incompatibility through these fields:
+
 | Field | Compatibility determinant |
 | --- | --- |
 | **Participants** | identifies every object required for the conflict to occur |
@@ -149,6 +158,8 @@ Configuration selection treats each [joint-decision group](#design-question-topo
 | **Resolution** | states the decision or change that removes the conflict |
 
 ## Option status
+
+The *option status* records how one option currently participates in its governed decision:
 
 | Status | Reading rule |
 | --- | --- |
@@ -164,4 +175,4 @@ Insufficient evidence does not force selection. A deferred option must state the
 
 ## Outcome rule
 
-The conclusion rule assigns one status to every option record. The decision outcome must match the selected option or compatible configuration. An assessment under one criterion cannot assign option status. The outcome also emits typed deltas for each component, relation, invariant, interface, or removal changed by the decision.
+The conclusion rule assigns one status to every option record. The decision outcome must match the selected option or compatible configuration. An assessment under one criterion cannot assign option status. In addition, the outcome emits typed deltas for each component, relation, invariant, interface, or removal changed by the decision.

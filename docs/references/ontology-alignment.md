@@ -8,21 +8,31 @@ index: "[[_index]]"
 
 Ontology alignment represents correspondences between entities in distinct ontologies. These correspondences support interoperability without silently merging the source systems [euzenat2013].
 
-## Native method
+## Native system
 
-An alignment contains correspondences between entities from two ontologies. Each correspondence states a relation and may carry a confidence measure. Common relations include equivalence and subsumption. Matching methods can use lexical or structural information. Other methods can use semantic information or external resources. Evaluation uses a reference alignment. Alternatively, evaluation tests the consequences required by the intended use [euzenat2013].
+**Organization.** An alignment contains correspondences, each relating two source entities through a stated relation and optional confidence measure. Matching may use lexical, structural, semantic, or external information.
 
-Methodological guidance adds an ordered procedure. First, the project states the purpose and selects the source ontologies. Next, the project chooses background resources and configures matching methods. Finally, reviewers inspect the result and evaluate its completeness and correctness. Incorrect correspondences can propagate unwanted consequences, while missing correspondences can block required inferences [euzenat2012].
+**Operation.** The project states the purpose, selects sources and background resources, configures matching, reviews the result, and evaluates it against a reference alignment or required consequences [euzenat2012] [euzenat2013].
 
-## Candidate contribution
+**Warrant.** Evaluation supports completeness and correctness only for the declared purpose and test. Incorrect correspondences can propagate unwanted consequences, while missing ones can block required inferences.
 
-Daedala could treat an alignment as an artifact between source frameworks. Each mapping would name two elements and the relation between them. Further fields would record its justification, confidence, and intended use. Conflicts would remain visible during synthesis.
+## Native elements relevant to Daedala
 
-Daedala must broaden the mapped entities and relation types. General frameworks contain procedures and criteria. General frameworks also contain records and normative claims. These objects need explicit relation semantics before Daedala can evaluate a mapping.
+**Alignment correspondences.** A correspondence preserves its source entities while stating their relation, justification, confidence, and intended use [euzenat2013]. ^alignment-correspondences
+
+**Consequence evaluation.** A mapping can be evaluated through the consequences required by its intended use rather than only against a reference alignment. ^consequence-evaluation
+
+## Daedala contributions
+
+The [semantic-alignment contribution](../contributions/align-source-semantics.md) broadens correspondences to framework concepts, procedures, criteria, records, and normative claims.
 
 ## Limits
 
-Alignment presupposes two explicit source systems. Alignment also requires a purpose for relating them. The method cannot establish the internal validity of either source. Informal frameworks may also lack stable identifiers, so some mappings will remain interpretive rather than machine-checkable.
+**Precondition.** Alignment presupposes two explicit source systems and a purpose for relating them.
+
+**Excluded responsibility.** The method cannot establish the internal validity of either source.
+
+**Representation limit.** Informal frameworks may lack stable identifiers, leaving some correspondences interpretive rather than machine-checkable.
 
 ## Sources
 

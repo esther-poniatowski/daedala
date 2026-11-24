@@ -6,30 +6,34 @@ index: "[[_index]]"
 
 # Conditional assurance and planning
 
-The conditional assurance-and-planning graph derives the method required by one design situation. Its five strata share typed objects without sharing inference rules.
+The *conditional assurance and planning model* derives the method required by one design situation. Its five strata share typed objects while preserving distinct inference rules.
 
 ## Control procedure
 
-- [ ] Record the situation facts, including their evidence, authority, version, scope, and uncertainty.
-- [ ] Appraise the evidence that supports or challenges each situation fact.
-- [ ] Evaluate each activation rule as `true`, `false`, or `unknown`.
-- [ ] Compile the active hard obligations, satisficing objectives, optimization criteria, and gates.
-- [ ] Appraise each evidence instance used for criterion work and adjudicate each source claim proposed to warrant criterion admission.
-- [ ] Discover the criteria that can change route feasibility or preference.
-- [ ] Review criterion coverage, then validate and admit or reject every discovered criterion.
-- [ ] Appraise the source contributions and method fragments considered for route construction.
-- [ ] Generate route candidates that cover every active hard obligation.
-- [ ] Record the candidate search scope, pruning rules, stopping rule, and residual search uncertainty.
-- [ ] Reject infeasible candidates before comparing preferred candidates.
-- [ ] Run reversible probes when unresolved uncertainty can change the preferred route.
-- [ ] Confirm one route through an explicit conclusion rule.
-- [ ] Resolve route-local choices, reopening route comparison when a later criterion can change route feasibility or preference.
-- [ ] Execute the route and collect separate witnesses for produced outputs and satisfied obligations.
-- [ ] Evaluate every active gate and record residual risks.
-- [ ] Accept a full or qualified baseline under the applicable acceptance rule.
-- [ ] Recompile the affected graph closure after a change.
+The control procedure orders its actions from situation evidence to baseline acceptance and later revision:
+
+1. Record the situation facts, including their evidence, authority, version, scope, and uncertainty.
+2. Appraise the evidence that supports or challenges each situation fact.
+3. Evaluate each activation rule as `true`, `false`, or `unknown`.
+4. Compile the active hard obligations, satisficing objectives, optimization criteria, and gates.
+5. Appraise each evidence instance used for criterion work, and adjudicate each source claim proposed to warrant criterion admission.
+6. Discover the criteria that can change route feasibility or preference.
+7. Review criterion coverage before validating and admitting or rejecting every discovered criterion.
+8. Appraise the reference contributions and method fragments considered for route construction.
+9. Generate route candidates that cover every active hard obligation.
+10. Record the candidate search scope, pruning rules, stopping rule, and residual search uncertainty.
+11. Reject infeasible candidates before comparing preferred candidates.
+12. When unresolved uncertainty can change the preferred route, run reversible probes.
+13. Confirm one route through an explicit conclusion rule.
+14. Resolve route-local choices. If a later criterion can change route feasibility or preference, then reopen route comparison.
+15. Execute the route, and collect separate witnesses for produced outputs and satisfied obligations.
+16. Evaluate every active gate, and record residual risks.
+17. Accept a full or qualified baseline under the applicable acceptance rule.
+18. After a change, recompile the affected graph closure.
 
 ## Strata
+
+Five strata separate the questions asked of normative conditions, warrants, operations, evaluations, and accepted artifacts:
 
 | Stratum | Objects | Governing question |
 | --- | --- | --- |
@@ -41,7 +45,11 @@ The conditional assurance-and-planning graph derives the method required by one 
 
 The strata may use one physical graph. Every implementation mechanism remains optional. A set of linked records conforms when it preserves the distinctions and rules defined here.
 
+Every authority field in these contracts references a typed [authority assignment](framing-and-requirements.md). The field does not own a role name, mandate, or decision right. An [assembled view](glossary.md#assembled-view) may display those referenced values without becoming their value owner.
+
 ## Situation facts and activation
+
+The *situation-fact record* supplies typed operands to activation rules through these fields:
 
 | Situation-fact field | Activation determinant |
 | --- | --- |
@@ -49,15 +57,17 @@ The strata may use one physical graph. Every implementation mechanism remains op
 | **Type and value** | supplies a typed operand to activation rules |
 | **Scope** | bounds the situations in which the value applies |
 | **Evidence** | supports or challenges the value |
-| **Authority** | identifies who can accept or revise the value |
+| **Authority** | references the typed assignment that may accept or revise the value |
 | **Version** | locates the value in the situation history |
 | **Uncertainty** | records what remains unknown about the value |
 
 An activation rule maps situation facts to `true`, `false`, or `unknown`. A `true` rule activates its object. A `false` rule keeps the object dormant. An `unknown` rule cannot silently deactivate a hard obligation: the responsible authority must conservatively activate it or block route confirmation.
 
-Every declared use compiles to a hard obligation. Reclassifying that obligation requires an authorized revision of the design situation.
+Every declared use compiles to a hard obligation. The obligation references the declared-use identity, copies no use field, and evaluates the use's activation rule over the same situation-fact versions. Its satisfaction rule follows the use's question-aggregation rule over the question pass results owned by the current [declared-use acceptance record](evaluation.md). Reclassifying the obligation requires an authorized revision of the design situation.
 
 ## Epistemic contracts
+
+Two epistemic records separate the proposition under review from the inference used to warrant its status. The *claim record* defines the proposition and its current warrant through these fields:
 
 | Claim field | Warrant determinant |
 | --- | --- |
@@ -68,8 +78,10 @@ Every declared use compiles to a hard obligation. Reclassifying that obligation 
 | **Required evidence strength** | fixes the minimum warrant admitted for the proposition |
 | **Defeaters** | states the conditions that defeat the current warrant |
 | **Status** | records open, warranted, defeated, or blocked state |
-| **Authority** | identifies who adjudicates the status |
+| **Authority** | references the typed assignment that adjudicates the status |
 | **Prerequisite versions** | records the evidence, premise, and rule versions used by the warrant |
+
+The *argument-rule record* defines the inference and its validation through these fields:
 
 | Argument-rule field | Inference determinant |
 | --- | --- |
@@ -84,7 +96,7 @@ Every declared use compiles to a hard obligation. Reclassifying that obligation 
 | **Provenance** | identifies the source or decision that supplies the rule |
 | **Validation method** | states how the inference rule is checked |
 | **Validation status** | records proposed, admitted, rejected, or blocked state |
-| **Validation authority** | identifies who can admit the rule |
+| **Validation authority** | references the typed assignment that may admit the rule |
 | **Primitive scope** | states the bounded scope of a rule admitted without derivation |
 
 The version fields apply to every warrant, including assessments, satisfaction witnesses, and gate verdicts. A warrant becomes latently stale when any recorded prerequisite or inference rule changes.
@@ -93,10 +105,12 @@ Only an argument rule with `admitted` validation status may change a claim statu
 
 ## Obligation contract
 
+The *obligation contract* defines activation, modality, satisfaction, and reopening through these fields:
+
 | Field | Obligation determinant |
 | --- | --- |
 | **Identity** | preserves the obligation across routes and baselines |
-| **Authority** | identifies the source entitled to impose or revise it |
+| **Authority** | references the typed assignment entitled to impose or revise it |
 | **Scope** | bounds the governed situations and objects |
 | **Activation rule** | derives whether the obligation applies |
 | **Modality** | distinguishes a hard obligation from a satisficing objective |
@@ -106,15 +120,17 @@ Only an argument rule with `admitted` validation status may change a claim statu
 | **Status** | derives dormant, active, satisfied, failed, or blocked state |
 | **Reopening condition** | identifies a change that invalidates the current status |
 
-A hard obligation constrains feasibility and blocks baseline acceptance when unsatisfied. A satisficing objective has an explicit target and can distinguish a full baseline from a qualified baseline. Its comparison rule may also order progress toward that target. No aggregate score is valid without an authorized utility rule.
+A hard obligation constrains feasibility and blocks baseline acceptance when unsatisfied. A satisficing objective has an explicit target and can distinguish a full baseline from a qualified baseline. Its comparison rule may additionally order progress toward that target. No aggregate score is valid without an authorized utility rule.
 
 An obligation is discharged only with status `satisfied`. A `failed` or `blocked` hard obligation blocks acceptance. An unmet satisficing objective remains active and is governed by the qualified-baseline rule.
 
 ## Optimization-criterion contract
 
+The *optimization-criterion contract* defines how one admitted criterion orders feasible candidates through these fields:
+
 | Field | Preference determinant |
 | --- | --- |
-| **Identity and authority** | identifies the criterion and who can revise it |
+| **Identity and authority** | identifies the criterion and references the typed assignment that may revise it |
 | **Scope and activation rule** | bounds the situations and candidates governed by the criterion |
 | **Comparison rule** | defines dominance, ties, and incomparability |
 | **Evidence rule** | states the warrant required for each candidate assessment |
@@ -158,6 +174,8 @@ Production never implies satisfaction. Trace never implies warrant. A gate canno
 
 ## Route candidates
 
+The *route-candidate record* binds fragment instances into a conditional partial order through these fields:
+
 | Field | Planning determinant |
 | --- | --- |
 | **Fragment instances** | identifies the primitive or composite operations proposed for this situation |
@@ -200,6 +218,8 @@ Route comparison begins only after the [criterion-set record](design-decisions.m
 
 ## Route-search record
 
+The *route-search record* bounds candidate generation and preserves the uncertainty left by its stopping rule through these fields:
+
 | Field | Search determinant |
 | --- | --- |
 | **Fragment base** | identifies the fragments and refinements available to candidate generation |
@@ -211,7 +231,7 @@ Route comparison begins only after the [criterion-set record](design-decisions.m
 
 The conclusion identifies the route as preferred among admitted candidates. A broader optimality claim requires a warranted completeness result for the declared search space.
 
-The search depth may bound candidate generation, but it cannot leave a confirmed route partly refined. A candidate that does not reach executable or assignable operations remains incomplete. Route confirmation must increase the depth or reject that candidate.
+The search depth may bound candidate generation, but it cannot leave a confirmed route partly refined. If a candidate lacks executable or assignable operations, then it remains incomplete. Route confirmation must increase the depth or reject that candidate.
 
 ## Provisional routes and probes
 
@@ -231,6 +251,8 @@ A coverage witness only shows that a route can attempt an obligation. A satisfac
 
 `fragment execution → output or claim → admitted evidence or test → satisfaction verdict → obligation`
 
+The *satisfaction-witness record* preserves each link in that completed chain through these fields:
+
 | Satisfaction-witness field | Adjudication determinant |
 | --- | --- |
 | **Identity** | preserves the witness across evaluation and revision |
@@ -240,12 +262,12 @@ A coverage witness only shows that a route can attempt an obligation. A satisfac
 | **Output or achieved state** | states the result whose adequacy is claimed |
 | **Evidence or test result** | supplies the admitted basis for adjudication |
 | **Achieved formality** | records the strength of the supplied witness |
-| **Adjudication authority** | identifies who assigns the verdict |
+| **Adjudication authority** | references the typed assignment that may assign the verdict |
 | **Prerequisite versions** | records every input, premise, rule, and evidence version used |
 | **Verdict** | applies the satisfaction-verdict semantics defined below |
 | **Reopening conditions** | identifies changes that invalidate the verdict |
 
-Evaluation procedures may produce evidence for this contract. They cannot redefine its fields or verdict semantics.
+Evaluation procedures may produce evidence for this contract. They cannot redefine its fields or verdict semantics. The *residual-risk record* then preserves each failure possibility that remains after execution through these fields:
 
 | Residual-risk field | Acceptance determinant |
 | --- | --- |
@@ -254,9 +276,9 @@ Evaluation procedures may produce evidence for this contract. They cannot redefi
 | **Uncertainty** | records the limits of those estimates |
 | **Affected obligation** | identifies the property placed at risk |
 | **Mitigation** | states the action that bounds likelihood or impact |
-| **Owner** | identifies who monitors the risk and applies mitigation |
+| **Monitoring role** | identifies the role that monitors the risk and applies mitigation |
 | **Acceptance threshold** | states when the risk is tolerable |
-| **Acceptance authority** | identifies who can accept the risk |
+| **Acceptance authority** | references the typed assignment that may accept the risk |
 | **Reopening trigger** | identifies evidence or change that ends acceptance |
 | **Prediction** | references the predicted risk used during route selection |
 | **Update evidence** | identifies the execution evidence used to revise the prediction |
@@ -265,6 +287,8 @@ Evaluation procedures may produce evidence for this contract. They cannot redefi
 A predicted risk supports route comparison before execution. A residual risk is the post-execution estimate updated from execution evidence.
 
 ## Satisfaction verdict
+
+The *satisfaction verdict* records the result of applying one obligation's satisfaction rule to its witness:
 
 | Verdict | Reading rule |
 | --- | --- |
@@ -276,9 +300,9 @@ The satisfaction verdict is authoritative for the governed proposition. The obli
 
 ## Baseline rules
 
-A **full baseline** requires every active hard obligation and satisficing objective to be `satisfied`. The full baseline also requires every active gate to be `passed`. A **qualified baseline** requires every active hard obligation to be `satisfied` and every active mandatory gate to be `passed`. Each active optional gate in a qualified baseline must be `passed` or `waived` under its waiver rule and authority. The qualified baseline may leave only satisficing objectives unmet. Optimization criteria receive Pareto and search-status reports in both baseline types.
+A **full baseline** requires every active hard obligation and satisficing objective to be `satisfied`, and every active gate to be `passed`. A **qualified baseline** requires every active hard obligation to be `satisfied` and every active mandatory gate to be `passed`. Each active optional gate in a qualified baseline must be `passed` or `waived` under its waiver rule and authority. The qualified baseline may leave only satisficing objectives unmet. Optimization criteria receive Pareto and search-status reports in both baseline types.
 
-Each unmet satisficing objective in a qualified baseline uses this record:
+Each unmet satisficing objective in a qualified baseline uses a *qualification record* with these fields:
 
 | Field | Qualification determinant |
 | --- | --- |
@@ -286,12 +310,12 @@ Each unmet satisficing objective in a qualified baseline uses this record:
 | **Consequence** | states the effects of the deficit |
 | **Residual risk** | identifies the accepted risk created by the deficit |
 | **Mitigation** | states how the project bounds the consequence or risk |
-| **Owner** | identifies who monitors the deficit and applies mitigation |
-| **Acceptance authority** | identifies who accepts the qualification |
+| **Monitoring role** | identifies the role that monitors the deficit and applies mitigation |
+| **Acceptance authority** | references the typed assignment that accepts the qualification |
 | **Expiry** | states the accepted duration of the qualification |
 | **Reopening condition** | identifies the change that ends acceptance |
 
-Incompatible hard obligations or a warranted proof that no feasible route exists blocks baseline acceptance and produces an infeasibility record. An incomplete search that finds no route produces only a `no-admitted-route` result with its residual search uncertainty.
+Incompatible hard obligations or a warranted proof that no feasible route exists blocks baseline acceptance and produces an *infeasibility record*. An incomplete search that finds no route produces only a `no-admitted-route` result with its residual search uncertainty. The infeasibility record defines the warranted conflict and its authorized repairs through these fields:
 
 | Infeasibility field | Repair determinant |
 | --- | --- |
@@ -299,7 +323,7 @@ Incompatible hard obligations or a warranted proof that no feasible route exists
 | **Warrant** | states the evidence and rules that establish infeasibility |
 | **Authorized repairs** | identifies the changes that the responsible authority may consider |
 | **Prohibited relaxation** | preserves hard obligations until an authorized situation revision changes them |
-| **Authority** | identifies who may revise the situation or accept a repair |
+| **Authority** | references the typed assignment that may revise the situation or accept a repair |
 
 ## Change semantics
 
@@ -313,7 +337,7 @@ A project may combine route, coverage, execution, and satisfaction fields in one
 
 - an applicability scan over a declared bounded fragment base proves one feasible candidate unique;
 - no branch, iteration, or unresolved activation exists;
-- no source contribution requires transformation;
+- no reference contribution requires transformation;
 - no unresolved conflict or route preference remains.
 
 The combined record must preserve the uniqueness witness, hard obligations, evidence, production, satisfaction, and change dependencies. An open fragment base or residual route-search uncertainty excludes this profile. Discovery of a second feasible route, a branch, a transformation, or an unresolved conflict activates the full planning profile.

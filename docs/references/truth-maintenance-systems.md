@@ -10,21 +10,29 @@ index: "[[_index]]"
 
 A truth-maintenance system records the justifications for current beliefs and revises dependent beliefs when those justifications change [doyle1979].
 
-## Native method
+## Native system
 
-Doyle's system associates each belief with recorded reasons. When an assumption or justification changes, the system revises the affected belief set and can use dependency-directed backtracking to locate responsible assumptions [doyle1979].
+**Organization.** Belief labels remain distinct from recorded reasons, and dependency relations connect supported beliefs to their assumptions and justifications.
 
-The method separates a belief label from the reason that currently supports it. This separation permits incremental revision instead of recomputing every conclusion from the beginning.
+**Operation.** A changed assumption or justification revises the affected belief set and can trigger dependency-directed backtracking to responsible assumptions.
 
-## Candidate contribution
+**Output.** The maintained belief set and its justifications support incremental revision instead of complete recomputation.
 
-Daedala uses reason maintenance for versioned warrants and structural dependency closure. A change invalidates active dependents and marks inactive dependents as latently stale. Reactivation verifies prerequisite versions before an earlier warrant can govern again.
+## Native elements relevant to Daedala
 
-Only immediate load-bearing relations require registration. Transitive impact may be derived from those edges.
+**Justification records.** A belief label and the reasons that currently support it remain separate, making the current basis inspectable [doyle1979]. ^justification-records
+
+**Dependency-directed revision.** Changes propagate through recorded dependencies and can locate responsible assumptions through backtracking. ^dependency-directed-revision
+
+## Daedala contributions
+
+The [assurance-dependency contribution](../contributions/preserve-assurance-dependencies.md) extends justification records with authorities and versioned warrants. The [lifecycle-state contribution](../contributions/project-lifecycle-states.md) uses dependency-directed revision to preserve unaffected states.
 
 ## Limits
 
-A truth-maintenance label does not establish epistemic truth, evidence admission, satisfaction, or baseline acceptance. Daedala adds explicit authorities, activation states, dormant-object handling, and baseline governance.
+**Excluded responsibility.** A truth-maintenance label does not establish epistemic truth, evidence admission, satisfaction, or baseline acceptance.
+
+**Transformation boundary.** Daedala adds explicit authorities, activation states, dormant-object handling, prerequisite versions, and baseline governance.
 
 ## Sources
 

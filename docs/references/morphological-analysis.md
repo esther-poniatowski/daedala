@@ -8,21 +8,29 @@ index: "[[_index]]"
 
 General morphological analysis constructs a configuration space for a complex problem. The space combines dimensions, admitted values, and compatibility constraints [ritchey2002].
 
-## Native method
+## Native system
 
-The method first formulates parameters that cover the problem under study. Each parameter receives a discrete set of possible values. Their Cartesian product defines a morphological field. Then, cross-consistency assessment examines value pairs from different parameters and excludes incompatible combinations [ritchey2015].
+**Organization.** Parameters cover the problem, each parameter has discrete values, their Cartesian product forms a morphological field, and cross-consistency judgments exclude incompatible value combinations.
 
-The output is a reduced space of configurations that satisfy the recorded judgments. Software can infer admissible configurations from this space without assigning numerical scores. The consistency review can also expose an unclear parameter or a dependency between parameters.
+**Operation.** The method formulates parameters and values, constructs the field, and examines value pairs from distinct parameters [ritchey2015].
 
-## Candidate contribution
+**Output.** The reduced field contains configurations that satisfy the recorded pairwise judgments and can expose unclear parameters or hidden dependencies.
 
-Daedala could use a morphological field to generate candidate framework architectures before selecting one. Separate dimensions might represent granularity and formalism. Other dimensions might represent lifecycle coverage and governance. Compatibility judgments would expose combinations that cannot coexist.
+## Native elements relevant to Daedala
 
-The adaptation must require an operational reading rule for every dimension. Parameters should be separable enough that one value does not encode another dimension. Each incompatibility judgment should also state its rationale and scope.
+**Morphological field.** Separable parameters and their admitted values define the configuration space before selection [ritchey2002]. ^morphological-field
+
+**Cross-consistency assessment.** Pairwise judgments exclude incompatible values from different parameters and record the reduced space [ritchey2015]. ^cross-consistency-assessment
+
+## Daedala contributions
+
+The [configuration-generation contribution](../contributions/generate-compatible-configurations.md) adapts the field and consistency assessment to framework options.
 
 ## Limits
 
-Morphological analysis does not prove that its parameters are complete or independent. Pairwise checks may miss a conflict among three or more values. The method generates admissible configurations but does not select one. The [criteria and evidence](questions-options-criteria.md) can govern that later choice.
+**Warrant boundary.** The method does not prove that its parameters are complete or independent, and pairwise checks may miss higher-order conflicts.
+
+**Excluded responsibility.** The reduced field generates configurations but does not choose among them.
 
 ## Sources
 

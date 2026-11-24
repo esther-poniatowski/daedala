@@ -6,24 +6,28 @@ index: "[[_index]]"
 
 # Method assembly
 
-Method assembly produces route candidates from compatible fragment instances. The [selection rule](obligation-graph.md) confirms one situated route to produce and evaluate a framework.
+The *method-assembly operation* produces route candidates from compatible fragment instances. The [selection rule](obligation-graph.md) confirms one situated route to produce and evaluate a framework.
 
 ## Assembly procedure
 
-- [ ] Compile the active obligations and gates from the design situation.
-- [ ] Select fragments that apply in the situation and can be executed by the available agents or tools.
-- [ ] Permit multiple producers only when their validation roles and reconciliation rule are declared.
-- [ ] Match every required input to an existing object or an earlier output.
-- [ ] Check interface compatibility between adjacent fragments.
-- [ ] Check semantic compatibility among their concepts, premises, and postconditions.
-- [ ] Bind inputs and order fragment instances as a partial order with explicit branches and iteration bounds.
-- [ ] Refine every composite fragment until its selected implementation reaches executable or assignable operations.
-- [ ] Assign each lifecycle gate to the fragment that produces its evidence.
-- [ ] Construct a coverage witness for every active hard obligation and gate.
-- [ ] Test each candidate for missing outputs, unjustified cycles, incompatible postconditions, and disqualifying risks.
-- [ ] Compare feasible candidates and confirm one route through an explicit conclusion rule.
+Method assembly orders its actions by the inputs needed to construct and compare route candidates:
+
+1. Compile the active obligations and gates from the design situation.
+2. Select fragments that apply in the situation and can be executed by the available agents or tools.
+3. Permit multiple producers only when their validation roles and reconciliation rule are declared.
+4. Match every required input to an existing object or an earlier output.
+5. Check interface compatibility between adjacent fragments.
+6. Check semantic compatibility among their concepts, premises, and postconditions.
+7. Bind inputs and order fragment instances as a partial order with explicit branches and iteration bounds.
+8. Refine every composite fragment until its selected implementation reaches executable or assignable operations.
+9. Assign each lifecycle gate to the fragment that produces its evidence.
+10. Construct a coverage witness for every active hard obligation and gate.
+11. Test each candidate for missing outputs, unjustified cycles, incompatible postconditions, and disqualifying risks.
+12. Compare feasible candidates and confirm one route through an explicit conclusion rule.
 
 ## Fragment contract
+
+The *fragment contract* defines one reusable design operation through these fields:
 
 | Field | Assembly determinant |
 | --- | --- |
@@ -41,7 +45,7 @@ Method assembly produces route candidates from compatible fragment instances. Th
 | **Resource model** | estimates bounded resources required for execution |
 | **Risk and reversibility** | states side effects, rollback conditions, and irreversible commitments |
 | **Branch and iteration semantics** | states branch conditions and termination or convergence rules |
-| **Refinement alternatives** | identifies admissible decompositions and the obligations that each decomposition preserves |
+| **Refinement alternatives** | identifies admissible decompositions and the obligations preserved by each decomposition |
 | **Refinement bounds** | gives conservative bounds for capabilities, resources, cost, predicted risk, satisficing progress, optimization performance, and assurance |
 | **Contract owner** | identifies the composite that owns the abstract contract |
 | **Production owner** | identifies the executable descendant or explicit delegate that produces each output |

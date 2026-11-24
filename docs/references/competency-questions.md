@@ -8,27 +8,33 @@ index: "[[_index]]"
 
 Competency questions state required ontology queries. The construct belongs to the larger Grüninger–Fox method and does not supply a complete development lifecycle [gruninger1995].
 
-## Native method
+## Native system
 
-The method begins with a motivating scenario. Problems in that scenario yield informal competency questions. The ontology must contain enough terminology to restate each question. Then, formal questions express entailment or consistency problems over the ontology's axioms. Completeness results test whether those axioms answer the formal questions [gruninger1995].
+**Organization.** A motivating scenario yields informal questions, the ontology vocabulary restates them, formal questions express entailment or consistency problems, and completeness results test the axioms. Stratification relates higher questions to the lower answers they require [gruninger1995] [uschold1996].
 
-Uschold and Grüninger recommend stratifying competency questions so that answering a higher question requires answers to lower questions. A rationale or decomposition explains the relation and constrains the ontology's design space without determining one ontology [uschold1996].
+**Operation.** Each proposed object, relation, or axiom traces to an informal question that requires it. Rationale and decomposition constrain the ontology design space without determining one ontology.
 
-This sequence traces each ontological commitment to a use requirement. Every proposed object, relation, or axiom needs an informal question that requires it. The formal questions also distinguish ontologies by their respective problems.
+**Output.** The method produces a stratified question set and formal adequacy tests for an ontology.
 
-## Candidate contribution
+**Boundary.** Question answerability does not establish the completeness, neutrality, or consistency of the question set.
 
-Daedala could adapt competency questions into acceptance questions for any framework. Each question would declare a required decision, explanation, or operation. The completed framework would need to support that result. Each proposed construct would also need a trace to an accepted question.
+## Native elements relevant to Daedala
 
-Daedala must separate informal answerability from formal entailment. A prose framework may supply a defensible answer without a logic that proves completeness. Therefore, only a representation with explicit inference semantics can support a formal adequacy claim.
+**Competency-question sequence.** The sequence from intended use through informal and formal questions traces required representational commitments to their motivating problems [gruninger1995]. ^competency-question-sequence
 
-Daedala extends stratification by distinguishing answer prerequisites from mutually presupposing design questions. The latter are decided as one configuration; any order among their members governs exposition only. This joint-decision rule is a Daedala extension rather than a claim imported from the source.
+**Competency-question adequacy.** Formal entailment or consistency questions test whether ontology axioms answer a declared query. A prose framework can support only interpretive answerability unless it declares inference semantics. ^competency-question-adequacy
+
+**Question stratification.** Higher questions can depend on lower answers, while the accompanying rationale explains the decomposition [uschold1996]. Daedala separates answer composition from adjudication order. ^question-stratification
+
+## Daedala contributions
+
+The [acceptance-question derivation](../contributions/derive-acceptance-questions.md) generalizes question-based adequacy beyond ontologies. The [framework-evaluation contribution](../contributions/evaluate-and-revise-frameworks.md) uses the questions as adequacy tests.
 
 ## Limits
 
-Competency questions test declared uses. The test does not establish the completeness, neutrality, or consistency of the question set. Answerability also leaves terminology and evidence untested. Lifecycle control remains untested as well. An [ontology lifecycle](methontology.md) or a set of [reuse scenarios](neon-methodology.md) would still govern construction and revision.
+**Excluded responsibility.** Competency questions leave terminology, evidence, lifecycle control, question-set discovery, and design-choice validity untested.
 
-The source does not define how to detect mutually presupposing groups or how such groups interact with a method's decision authority.
+**Extension boundary.** The source does not define `composes-answer`, `must-precede`, mutually presupposing design-question groups, or their authority semantics. Those relations are Daedala decisions.
 
 ## Sources
 

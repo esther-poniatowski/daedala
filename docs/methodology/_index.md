@@ -14,6 +14,7 @@ Guides a framework from its design situation to a validated and revisable baseli
 
 ## Method structure
 
+- [Methodology glossary](glossary.md): defines the controlled terms used across the method
 - [Conditional assurance and planning](obligation-graph.md): derives the method required by one design situation
 - [Conceptual kernel](conceptual-kernel.md): fixes the objects and distinctions shared by every framework-design route
 - [Discovery control](discovery-control.md): bounds searches and the conclusions warranted by their stopping rules
@@ -23,7 +24,8 @@ Guides a framework from its design situation to a validated and revisable baseli
 ## Construction operations
 
 - [Framing and requirements](framing-and-requirements.md): converts a design situation into declared uses and acceptance questions
-- [Source appraisal](source-appraisal.md): admits source contributions and evidence under explicit authority and relevance rules
+- [Framing-record provenance](framing-record-provenance.md): distinguishes imported framing constructs from Daedala synthesis decisions
+- [Source appraisal](source-appraisal.md): admits reference contributions and evidence under explicit authority and relevance rules
 - [Semantic control](semantic-control.md): reconciles meanings and source correspondences before components are combined
 - [Design decisions](design-decisions.md): evaluates genuine alternatives under stated criteria and evidence
 - [Method assembly](method-assembly.md): assembles and compares feasible route candidates for one design situation
@@ -33,4 +35,4 @@ Guides a framework from its design situation to a validated and revisable baseli
 
 - [Evaluation](evaluation.md): determines whether the assembled framework is coherent and adequate for its declared uses
 - [Change control](change-control.md): invalidates affected warrants when a premise or component changes
-- [Reference responsibilities](reference-responsibilities.md): assigns each source framework one bounded responsibility in Daedala
+- [Reference contribution map](reference-responsibilities.md): distinguishes native source authority from independently governed Daedala contributions

@@ -10,21 +10,29 @@ index: "[[_index]]"
 
 The W3C Provenance Ontology (PROV-O) relates entities to activities and agents. PROV-O expresses these relations in an OWL 2 vocabulary [w3c2013_prov-o].
 
-## Native model
+## Native system
 
-An entity has fixed properties within one provenance account. The entity may be physical or digital. A conceptual entity and other kinds are also admitted. An activity occurs over time and uses or produces entities. An agent bears responsibility for an activity or entity. Core relations record generation and use. Other core relations record derivation, attribution, and association [w3c2013_prov-o].
+**Organization.** Entities retain fixed properties within one provenance account, activities occur over time and use or produce entities, and agents bear responsibility. Core relations express generation, use, derivation, attribution, and association.
 
-Qualified relations describe an influence in more detail. A qualification can identify the relevant activity or agent. The qualification can also identify a role or plan. A separate qualification can identify time. PROV-O supports incremental use. A record can begin with core terms and add only the qualifications required by its queries.
+**Operation.** Qualified relations add an activity, agent, role, plan, or time to an influence. A provenance record can begin with core terms and add only the qualifications required by its queries.
 
-## Candidate contribution
+**Boundary.** PROV-O records influence and responsibility rather than design rationale, method structure, or future requirements.
 
-Daedala could use PROV-O to record the history of framework artifacts. A revision could identify its source and producing activity. The revision could also identify the responsible agent and supporting evidence. These relations would support traceability across generated documents and transformations.
+## Native elements relevant to Daedala
 
-Daedala should preserve the difference between provenance and rationale. A relation of derivation can connect two artifacts. The derivation between those artifacts does not state why a design option was selected. QOC or another rationale model must carry that justification.
+**Core provenance.** Entities, activities, agents, and their core relations can trace framework artifacts to sources, producing activities, and responsible agents [w3c2013_prov-o]. ^core-provenance
+
+**Qualified influence.** A qualified relation adds the role, plan, activity, agent, or time required by a provenance query. ^qualified-influence
+
+## Daedala contributions
+
+The [artifact-provenance contribution](../contributions/represent-artifact-provenance.md) evaluates a PROV-O application profile. The [plan-execution contribution](../contributions/represent-plan-execution.md) uses its execution provenance with plan and workflow models.
 
 ## Limits
 
-PROV-O provides only a minimal account of plans and does not describe method structure. The vocabulary also records past influence more directly than future requirements. [P-Plan](p-plan.md) supplies a prospective plan structure. [ProvONE](provone.md) supplies a model of workflow execution.
+**Excluded responsibility.** PROV-O supplies only a minimal account of plans and does not describe method structure, rationale, or future requirements.
+
+**Integration boundary.** Derivation between artifacts does not state why a design option was selected. Rationale requires a distinct model.
 
 ## Sources
 

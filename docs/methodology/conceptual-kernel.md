@@ -6,82 +6,52 @@ index: "[[_index]]"
 
 # Conceptual kernel
 
-The conceptual kernel fixes the objects represented by every Daedala route. The [conditional assurance-and-planning graph](obligation-graph.md) governs their activation and relations. Their storage format and formal encoding remain open.
+The conceptual kernel groups the [controlled objects](glossary.md) that every Daedala route may represent and states the relations that must remain coherent among them. The [conditional assurance and planning model](obligation-graph.md) governs their activation. Their storage format and formal encoding remain open.
 
 ## Design context
 
-| Object | Definition |
-| --- | --- |
-| **Design situation** | Record of the conditions governing one framework-design effort |
-| **Framework** | Coordinated system of components, relations, and rules intended to support declared uses |
-| **Framework baseline** | Versioned snapshot of an accepted framework and the decision state governing it |
-| **Declared use** | Result that an intended user must obtain from the framework in the design situation |
-| **Acceptance question** | Question whose answer demonstrates one declared use |
-| **Component** | Unit governed independently at a declared abstraction level |
+The design context relates the objects that state why a framework is needed, what the framework must enable, and which accepted version currently governs work:
 
-The granularity policy names the abstraction level and the independent responsibility, dependency set, and adequacy judgment required at that level. Components may contain components governed at a finer level.
+- a [*design situation*](glossary.md#design-situation) references the relevant [*roles*](glossary.md#role), [*authority assignments*](glossary.md#authority-assignment), and [*situation facts*](glossary.md#situation-fact);
+- each [*declared use*](glossary.md#declared-use) belongs to one design situation and requires one result for one role;
+- each [*acceptance question*](glossary.md#acceptance-question) tests one declared use, while a [*question relation*](glossary.md#question-relation) connects two questions without merging them;
+- a [*discovery protocol*](glossary.md#discovery-protocol) governs each [*discovery execution*](glossary.md#discovery-execution) that supports a bounded coverage claim;
+- a [*framework*](glossary.md#framework) contains independently governed [*components*](glossary.md#component); and
+- a [*framework baseline*](glossary.md#framework-baseline) preserves one accepted framework version and its governing decision state.
+
+Each component has an explicit abstraction level, responsibility, dependency set, and adequacy judgment. A component may contain components governed at a finer level.
 
 ## Normative objects
 
-| Object | Definition |
-| --- | --- |
-| **Situation fact** | Typed, scoped, evidenced condition used by an activation rule |
-| **Activation rule** | Rule that evaluates situation facts as `true`, `false`, or `unknown` for one governed object |
-| **Obligation** | Condition that applies when its activation rule evaluates as active |
-| **Hard obligation** | Obligation whose failure makes a route infeasible or blocks baseline acceptance |
-| **Satisficing objective** | Non-blocking obligation with an explicit target that distinguishes full from qualified baselines |
-| **Optimization criterion** | Subtype of decision criterion that orders feasible routes without receiving a satisfaction verdict |
+Normative objects determine which conditions bind a design run and how strongly each condition governs acceptance. An [*activation rule*](glossary.md#activation-rule) evaluates referenced situation facts for one object. An active [*obligation*](glossary.md#obligation) then governs route feasibility or baseline acceptance according to its modality:
 
-Every declared use compiles to a hard obligation. A use can become an objective only through an authorized revision of the design situation.
+- a [*hard obligation*](glossary.md#hard-obligation) blocks feasibility or acceptance when its satisfaction fails;
+- a [*satisficing objective*](glossary.md#satisficing-objective) distinguishes a full baseline from a qualified baseline when its target remains unmet; and
+- an [*optimization criterion*](glossary.md#optimization-criterion) orders feasible routes without receiving a satisfaction verdict.
+
+Every declared use compiles to a hard obligation. Only an authorized revision of the design situation may change that use into a satisficing objective.
 
 ## Semantic objects
 
-| Object | Definition |
-| --- | --- |
-| **Concept** | Unit of meaning used to classify or characterize objects in the framework's subject matter |
-| **Designation** | Sign or expression used to refer to a concept |
-| **Correspondence** | Justified relation between objects from distinct sources that preserves both source identities |
-| **Source contribution** | Construct, operation, evidence item, or representational resource assessed for a target transformation |
-| **Dependency clause** | Conditional relation whose prerequisites combine by conjunction, disjunction, threshold, or a declared defeasible rule |
-| **Conflict** | Demonstrated impossibility of an identified set of objects jointly satisfying an active obligation |
-| **Tradeoff** | Difference in criterion performance between objects that can coexist |
+Semantic objects preserve meaning while sources and framework elements are compared or transformed. A [*concept*](glossary.md#concept) carries meaning, whereas a [*designation*](glossary.md#designation) refers to that concept. Therefore, a meaning change creates a concept change, while a change confined to expression creates a designation change.
 
-A meaning change creates a concept change. A change confined to expression creates a designation change. A correspondence preserves its endpoints. A merger creates a new object and requires a separate conflict decision.
+A [*correspondence*](glossary.md#correspondence) relates distinct source objects while preserving both endpoints. By contrast, a merger creates a new object and requires a separate decision about [*conflicts*](glossary.md#conflict). A *native basis* identifies one source element assessed for transformation, while a [*reference contribution*](glossary.md#reference-contribution) governs the resulting Daedala operation or resource. A [*dependency clause*](glossary.md#dependency-clause) states how prerequisite objects affect another object, while a [*tradeoff*](glossary.md#tradeoff) compares compatible options rather than declaring them inconsistent.
 
 ## Decision objects
 
-| Object | Definition |
-| --- | --- |
-| **Premise** | Proposition accepted provisionally as an input to one or more decisions |
-| **Evidence** | Located support for or challenge to a premise, criterion, or option |
-| **Evidence instance** | Evidence item appraised under the admission profile for its evidence type |
-| **Design question** | Choice whose alternatives produce materially different framework behavior or structure |
-| **Option** | Candidate answer to a design question |
-| **Criterion** | Validated rule assigning a [decision effect](design-decisions.md) to a relevant option property |
-| **Assessment** | Claim about an option under a criterion, supported by evidence or an explicit premise |
-| **Decision** | Situated selection, rejection, or deferral of an option |
-| **Rationale** | Complete justification recorded for a decision |
-| **Claim** | Scoped proposition supported or challenged through an explicit argument rule |
+Decision objects separate the choice to make from the support used to make it. An acceptance question tests what the framework must support. A [*design question*](glossary.md#design-question) instead asks how the framework will support it, and each [*option*](glossary.md#option) proposes one answer to that choice.
 
-An acceptance question tests what the framework must support. A design question organizes a genuine choice about how the framework will support it. A criterion states how to judge. Evidence reports an option's observed or derived performance under that judgment. A premise enters the reasoning, while evidence supports or challenges that premise. An option remains a candidate until a decision retains it as a component or rejects it.
+A [*criterion*](glossary.md#criterion) states how to judge a relevant property. An [*assessment*](glossary.md#assessment) applies that criterion to one option. A [*premise*](glossary.md#premise) enters the reasoning provisionally, while [*evidence*](glossary.md#evidence) supports or challenges a premise, assessment, or [*claim*](glossary.md#claim). Each [*evidence instance*](glossary.md#evidence-instance) must pass its applicable admission profile before it can supply that support.
+
+A [*decision*](glossary.md#decision) retains, rejects, or defers an option for one situation. Its [*rationale*](glossary.md#rationale) records how the conclusion follows. Until that decision retains an option as a component, the option remains only a candidate.
 
 ## Method and change objects
 
-| Object | Definition |
-| --- | --- |
-| **Method fragment** | Reusable design operation conforming to the [fragment contract](method-assembly.md) |
-| **Route candidate** | Partially ordered set of bound fragment instances proposed for one design situation |
-| **Situated route** | Confirmed route candidate selected for one design situation |
-| **Execution trace** | Record of the operations and outputs that occurred during one route execution |
-| **Coverage witness** | Derivation showing how a route candidate can discharge one active obligation or gate |
-| **Satisfaction witness** | Completed chain from execution through evidence or a test to an obligation verdict |
-| **Gate verdict** | Result of applying one active gate's pass rule to its required evidence |
-| **Predicted risk** | Bounded estimate of a failure possibility expected to remain after route execution |
-| **Residual risk** | Post-execution estimate of a bounded failure possibility, updated from execution evidence |
-| **Change** | Revision to an accepted object |
-| **Impact set** | Structural descendants whose active or dormant warrants require classification after a change |
+Method objects distinguish reusable operations, the plan selected for one situation, and the work that actually occurred. A [*method fragment*](glossary.md#method-fragment) defines one reusable operation. A [*route candidate*](glossary.md#route-candidate) binds fragment instances into a partial order, while a [*situated route*](glossary.md#situated-route) confirms one candidate for execution. An [*execution trace*](glossary.md#execution-trace) records completed operations and outputs without replacing the method or route.
 
-A method definition states reusable possibilities. A route candidate binds those possibilities into a partial order. A situated route confirms one candidate. An execution trace records completed operations and their outputs. The trace does not replace the method, route, or satisfaction witness.
+Assurance objects connect planned work to acceptance. A [*coverage witness*](glossary.md#coverage-witness) shows how a route candidate can discharge an obligation or gate. A [*satisfaction witness*](glossary.md#satisfaction-witness) instead connects an achieved result to an obligation verdict, while a [*gate verdict*](glossary.md#gate-verdict) applies one gate's pass rule. A [*predicted risk*](glossary.md#predicted-risk) estimates a failure possibility before execution, and a [*residual risk*](glossary.md#residual-risk) updates that estimate from execution evidence.
+
+Change objects localize revision. A [*change*](glossary.md#change) revises an accepted object, and the resulting [*impact set*](glossary.md#impact-set) identifies every structural descendant whose warrant requires classification.
 
 ## Coherence
 
@@ -89,7 +59,7 @@ A framework is internally coherent for a design situation only when every condit
 
 - every component traces to an active hard obligation or satisficing objective;
 - every active dependency clause is satisfied;
-- every accepted output has one authoritative owner;
+- every accepted output has one authoritative production owner;
 - declared producers, reviewers, and validators have reconciliation rules when their work overlaps;
 - no unresolved semantic collision affects interpretation;
 - selected options are jointly compatible;

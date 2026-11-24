@@ -10,21 +10,29 @@ index: "[[_index]]"
 
 Basic Formal Ontology (BFO) provides general categories and relations for scientific domain ontologies. Its design aims to support interoperability across those ontologies [iso2021_bfo].
 
-## Native model
+## Native system
 
-BFO distinguishes continuants from occurrents. Continuants persist through time, while occurrents unfold through time. The continuant branch separates independent entities from qualities and realizable entities. The occurrent branch includes processes and temporal regions [bfo2020].
+**Scope.** Its realist classes represent types of entities in reality rather than concepts or data structures.
 
-BFO adopts a realist orientation. Its classes represent types of entities in reality rather than concepts or data structures. ISO/IEC 21838-2:2021 standardizes BFO 2020. The specification includes OWL 2 and Common Logic artifacts [iso2021_bfo].
+**Organization.** The upper ontology separates continuants, which persist through time, from occurrents, which unfold through time. Continuants divide into independent entities, qualities, and realizable entities. By contrast, occurrents include processes and temporal regions [bfo2020].
 
-## Candidate contribution
+**Output.** BFO 2020 is standardized by ISO/IEC 21838-2:2021 and supplied through OWL 2 and Common Logic artifacts [iso2021_bfo].
 
-Daedala could use BFO to test the upper categories of a domain ontology. The ontology would be an output of the Daedala method. BFO distinguishes objects and their qualities from processes. BFO also distinguishes roles from dispositions. Compatible scientific ontologies could reuse these distinctions.
+**Boundary.** The realist commitment governs what its classes may represent.
 
-BFO's role should remain conditional. A Daedala model might need to represent information artifacts or conceptual objects. Candidate objects include questions and propositions. Criteria and framework components are further candidates. Daedala must first decide which objects belong to its scope. Before any import, Daedala must also account explicitly for their relation to BFO categories.
+## Native elements relevant to Daedala
+
+**BFO category system.** The distinctions among objects, qualities, processes, roles, and dispositions can test the upper categories of a realist domain ontology produced by Daedala. Information artifacts and conceptual objects require an explicit mapping before classification [bfo2020]. ^bfo-category-system
+
+## Daedala contributions
+
+The [realist-category test](../contributions/test-realist-categories.md) conditionally applies this category system to a domain ontology.
 
 ## Limits
 
-BFO does not provide a process for framework design, a terminology method, or a rationale notation. Its realist commitments may conflict with conceptualist or information-centered frameworks. Therefore, any import requires a separate foundational choice and an explicit mapping from Daedala objects to BFO entities.
+**Scope boundary.** BFO does not provide a framework-design process, terminology method, or rationale notation.
+
+**Compatibility risk.** Its realist commitments may conflict with conceptualist or information-centered frameworks, so an import requires a separate foundational choice.
 
 ## Sources
 

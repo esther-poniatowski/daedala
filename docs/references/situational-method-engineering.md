@@ -10,21 +10,31 @@ index: "[[_index]]"
 
 Situational method engineering assembles a project method from reusable fragments. The project situation determines which fragments apply [harmsen1994] [brinkkemper1996].
 
-## Native method
+## Native system
 
-A method base stores fragments from existing systems-development methods. Each fragment represents part of a method and declares information needed for selection. A project profile states the current conditions. Construction rules combine suitable fragments into a method for that profile. Consistency rules test the assembled whole [harmsen1994].
+**Organization.** A method base stores fragments, a project profile records conditions, construction rules combine suitable fragments, and consistency rules test the assembled method.
 
-The approach seeks controlled flexibility between two extremes. One extreme applies the same method to every project. The other adapts a method without an explicit basis. Method engineering also requires a language for products and processes. The language must also represent tools and their relations [brinkkemper1996].
+**Operation.** Fragment selection and assembly provide a controlled alternative to one universal method or adaptation without an explicit basis.
 
-## Candidate contribution
+**Output.** The method produces a situated project method represented through products, processes, tools, and their relations [brinkkemper1996].
 
-Daedala could treat reusable design operations as method fragments. Each fragment would declare its goal and input state. Each fragment would also declare its output artifact and procedure. Applicability conditions would constrain its use. Then, a project profile would select and order the admitted fragments.
+## Native elements relevant to Daedala
 
-Daedala first needs a meta-model for fragments and a test for situational fit. The fragments may come from ontology engineering or terminology work. Alternatively, fragments may come from synthesis or design rationale. Their inputs and outputs need explicit shared types before assembly.
+**Project profile.** Project conditions are recorded in a profile that governs fragment selection for the situated method [harmsen1994]. ^project-profile
+
+**Situational fragment assembly.** Project conditions select fragments from a method base, and construction and consistency rules assemble them into one situated method [harmsen1994]. ^situational-fragment-assembly
+
+**Fragment contract.** A reusable fragment needs information that supports selection and combination within the method language. ^fragment-contract
+
+## Daedala contributions
+
+The [design-situation contribution](../contributions/frame-governed-design-situations.md) generalizes the project profile. The [situated-method contribution](../contributions/assemble-situated-methods.md) generalizes fragments from systems development to framework-design operations.
 
 ## Limits
 
-Situational method engineering does not establish that a fragment is epistemically sound. The assembled method may also combine incompatible premises. Daedala would need to check both interfaces and semantics before assembly.
+**Excluded responsibility.** Situational method engineering does not establish that a fragment is epistemically sound or that its premises are compatible with another fragment.
+
+**Transformation requirement.** Daedala fragments require typed goals, inputs, outputs, procedures, applicability, and assurance contracts before assembly.
 
 ## Sources
 

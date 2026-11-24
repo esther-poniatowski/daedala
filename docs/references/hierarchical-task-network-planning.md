@@ -10,21 +10,29 @@ index: "[[_index]]"
 
 Hierarchical task-network (HTN) planning constructs plans by refining compound tasks into task networks that eventually contain executable primitive tasks [erol1994].
 
-## Native method
+## Native system
 
-An HTN planning problem supplies tasks, methods that decompose compound tasks, primitive operators, and constraints on the resulting network. Refinement selects applicable methods until the retained network can be executed. Ordering constraints may leave independent tasks partially ordered [erol1994].
+**Organization.** A planning problem relates compound and primitive tasks, decomposition methods, primitive operators, and constraints on the task network.
 
-The formalism makes hierarchical search explicit. Its theoretical analysis also shows that expressive decomposition languages can make planning computationally difficult, so a practical method needs bounded search and admissible pruning rules [erol1994].
+**Operation.** Refinement selects applicable methods until the retained network can be executed. Ordering constraints may leave independent tasks partially ordered [erol1994].
 
-## Candidate contribution
+**Warrant.** A retained network is executable only after refinement reaches primitive tasks under the network constraints. Because expressive decomposition enlarges the search space, it requires bounded search and admissible pruning.
 
-Daedala uses compound-task refinement to distinguish a composite fragment's abstract contract from the operations that realize it. A confirmed route must refine every selected fragment to executable or assignable operations. Route-search records therefore state the fragment base, refinement depth, pruning rules, and residual uncertainty.
+## Native elements relevant to Daedala
 
-HTN encoding and automated planning remain optional. Manual route construction conforms when it preserves refinement, ordering, and executability.
+**Compound-task refinement.** Applicable methods replace a compound task with a constrained task network until executable primitive tasks remain [erol1994]. ^compound-task-refinement
+
+**Partial ordering.** Ordering constraints preserve required dependencies while leaving independent tasks unordered. ^partial-ordering
+
+## Daedala contributions
+
+The [situated-method contribution](../contributions/assemble-situated-methods.md) uses refinement and partial ordering without requiring automated HTN encoding.
 
 ## Limits
 
-Task decomposition does not activate obligations, validate evidence, preserve assurance automatically, or choose among feasible routes. Every refinement must preserve the parent's declared contract, and preference remains governed by Daedala's decision rules.
+**Excluded responsibility.** Task decomposition does not activate obligations, validate evidence, preserve assurance automatically, or choose among feasible routes.
+
+**Compatibility condition.** Every refinement must preserve the parent contract, while Daedala decision rules govern route preference.
 
 ## Sources
 

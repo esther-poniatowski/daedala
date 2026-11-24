@@ -8,21 +8,29 @@ index: "[[_index]]"
 
 Best-fit framework synthesis combines a relevant prior framework with qualitative findings. Those findings can confirm, extend, or challenge its themes [carroll2011] [carroll2013].
 
-## Native method
+## Native system
 
-The method first searches systematically for a relevant theory, model, or framework. Its concepts become an a priori coding framework. Reviewers code study data deductively against those concepts. Then, an inductive analysis derives new themes from unmatched data. The combined themes support a revised conceptual model [carroll2013].
+**Organization.** A prior theory, model, or framework supplies an a priori coding structure. Deductive coding relates study data to that structure, while inductive analysis derives themes from unmatched data.
 
-The review defines the context of the output. The output does not extend automatically to other contexts. A systematic search and transparent coding provide the first quality controls. Critical appraisal and a defensible final model provide further controls.
+**Operation.** The method searches for the prior framework, codes admitted findings against it, analyzes unmatched findings, and combines both theme sets [carroll2013].
 
-## Candidate contribution
+**Output.** The combined themes support a revised conceptual model bounded by the review context.
 
-Daedala could use this method when a framework must integrate established models with new findings. The a priori framework would provide an initial structure. Unmatched findings would expose omissions or changes required by the target context. This route constrains both reuse and invention.
+**Warrant.** Systematic search, transparent coding, critical appraisal, and a defensible final model support the synthesis within its governed context. They do not extend it automatically to another context.
 
-Daedala must define the admitted evidence for each target framework. Empirical findings and implementation records require distinct appraisal rules. Formal results and expert arguments require other rules. The method must also distinguish a failed empirical fit from a term mismatch or incompatible premises.
+## Native elements relevant to Daedala
+
+**Deductive–inductive synthesis.** The procedure preserves an admitted prior structure while unmatched findings expose omissions or context-specific changes. This element is relevant only when the evidence type and coding procedure fit the target synthesis [carroll2013]. ^deductive-inductive-synthesis
+
+## Daedala contributions
+
+The [evidence-led framework synthesis route](../contributions/synthesize-frameworks-from-evidence.md) adapts this procedure to framework construction.
 
 ## Limits
 
-Researchers developed best-fit framework synthesis for qualitative reviews. The method cannot generate a design from requirements alone. The method also cannot validate ontology entailments or assemble procedural fragments. An unsuitable starting framework can bias every later code, so its selection remains a load-bearing choice.
+**Scope boundary.** The method was developed for qualitative reviews and cannot generate a design from requirements alone, validate ontology entailments, or assemble procedural fragments.
+
+**Residual risk.** An unsuitable starting framework can bias every later coding decision.
 
 ## Sources
 

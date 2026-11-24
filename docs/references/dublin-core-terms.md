@@ -10,21 +10,27 @@ index: "[[_index]]"
 
 Dublin Core Metadata Terms supplies stable identifiers for resource metadata. Its term set includes properties and classes. Datatypes and encoding schemes complete the set [dcmi2020].
 
-## Native model
+## Native system
 
-The vocabulary covers resource identity and responsibility. The vocabulary also covers dates, types, and relations. Further terms cover rights and provenance. Each term has a URI, definition, and term type. Some terms declare a domain or range. Further terms declare a broader property or recommended value scheme [dcmi2020].
+**Organization.** The vocabulary contains properties, classes, datatypes, and encoding schemes. Each term has a URI, definition, and term type. Selected terms additionally define domains, ranges, broader properties, or recommended value schemes.
 
-Application profiles can combine these terms with compatible vocabularies. RDF applications can use their formal implications. Other systems can use the natural-language definitions and guidance.
+**Operation.** Application profiles select terms, constrain their use, and may combine them with compatible vocabularies. RDF systems can use formal implications, while other systems can use the natural-language definitions.
 
-## Candidate contribution
+**Boundary.** The vocabulary describes resources through broad metadata relations rather than precise design or inferential semantics.
 
-Daedala could reuse DCTERMS for metadata shared by every framework artifact. Standard properties could identify creators and versions. Other properties could identify dates and sources. A relation property could connect an artifact to its replacement. Another property could name a documented relation to a second resource without adding a local synonym.
+## Native elements relevant to Daedala
 
-Daedala should define an application profile rather than import every term. Each selected property needs a cardinality, value form, and usage rule. A new relation belongs outside DCTERMS when the broad source term cannot express the required dependency.
+**Dublin Core term model.** Resource identity, responsibility, dates, types, sources, rights, provenance, and broad relations are expressed through stable terms whose use can be constrained by an application profile [dcmi2020]. ^dublin-core-term-model
+
+## Daedala contributions
+
+The [resource-metadata contribution](../contributions/describe-resource-metadata.md) evaluates an application profile. The [artifact-provenance contribution](../contributions/represent-artifact-provenance.md) can combine selected metadata with provenance relations.
 
 ## Limits
 
-DCTERMS describes resources. Its broad relations cannot precisely represent design questions or inferential dependencies. DCTERMS relations also cannot represent method steps or execution traces. The vocabulary complements rather than replaces [provenance relations](prov-o.md) or any future formal model of Daedala.
+**Excluded responsibility.** DCTERMS cannot precisely represent design questions, inferential dependencies, method steps, or execution traces.
+
+**Integration boundary.** A broad source term cannot replace a more precise Daedala relation. In particular, provenance and execution require separate models.
 
 ## Sources
 

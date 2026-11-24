@@ -6,24 +6,28 @@ index: "[[_index]]"
 
 # Framework assembly
 
-Framework assembly constructs one framework from the components retained by accepted decisions.
+The *framework-assembly operation* constructs one framework from the components retained by accepted decisions.
 
 ## Assembly procedure
 
-- [ ] Carry forward every unchanged accepted component when revising a framework.
-- [ ] Declare the abstraction levels and granularity rule used for this framework.
-- [ ] Create or update one component record for every retained option that changes framework content.
-- [ ] Assign each component one responsibility and one primary governing hard obligation or satisficing objective.
-- [ ] Add an acceptance question when the primary property derives from a declared use.
-- [ ] Specify the component's required inputs, provided outputs, and interface.
-- [ ] Record every dependency on another component or method object.
-- [ ] Assign one authoritative owner to every accepted output.
-- [ ] Declare reconciliation rules for independent production, review, or validation of the same property.
-- [ ] Detect missing inputs, unresolved dependency cycles, and incompatible outputs.
-- [ ] Construct the component set and its relations.
-- [ ] Submit the assembled framework to the framework-assembly and compatibility gates.
+Framework assembly orders its actions by the information required to define and test each component:
+
+1. When revising a framework, carry forward every unchanged accepted component.
+2. Declare the abstraction levels and granularity rule used for this framework.
+3. Create or update one component record for every retained option that changes framework content.
+4. Assign each component one responsibility and one primary governing hard obligation or satisficing objective.
+5. Add an acceptance question when the primary property derives from a declared use.
+6. Specify the component's required inputs, provided outputs, and interface.
+7. Record every dependency on another component or method object.
+8. Assign one authoritative production owner to every accepted output.
+9. Declare reconciliation rules for independent production, review, or validation of the same property.
+10. Detect missing inputs, unresolved dependency cycles, and incompatible outputs.
+11. Construct the component set and its relations.
+12. Submit the assembled framework to the framework-assembly and compatibility gates.
 
 ## Component record
+
+The *component record* defines one independently governed framework unit through these fields:
 
 | Field | Assembly determinant |
 | --- | --- |
@@ -43,6 +47,8 @@ Framework assembly constructs one framework from the components retained by acce
 
 ## Framework record
 
+The *framework record* assembles the accepted components and their governing relations through these fields:
+
 | Field | Assembly determinant |
 | --- | --- |
 | **Identity** | identifies the framework independently of one version |
@@ -53,7 +59,7 @@ Framework assembly constructs one framework from the components retained by acce
 
 ## Assembly rule
 
-The framework passes assembly only when each component meets its record contract. Every component must have one responsibility at its abstraction level, one primary governing property, and satisfied inputs. A child may inherit the governing property of a composite only when the parent's scope covers the child's responsibility; otherwise, the child requires its own link. An acceptance question is required only when the primary property is a hard obligation derived from a declared use. Optimization criteria assess configurations and cannot govern the existence of a component. Every interface and dependency must be current. Every accepted output must have one authoritative owner. Declared independent validators require a reconciliation rule. The component set must have no missing output or blocking conflict.
+The framework passes assembly only when each component meets its record contract. Every component must have one responsibility at its abstraction level, one primary governing property, and satisfied inputs. If the parent's scope covers a child's responsibility, then the child may inherit the governing property of the composite; otherwise, the child requires its own link. An acceptance question is required only when the primary property is a hard obligation derived from a declared use. Optimization criteria assess configurations and cannot govern the existence of a component. Every interface and dependency must be current. Every accepted output must have one authoritative production owner. Declared independent validators require a reconciliation rule. The component set must have no missing output or blocking conflict.
 
 ## Delta rule
 
