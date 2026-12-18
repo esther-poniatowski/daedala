@@ -2,40 +2,25 @@
 
 Daedala provides a method that helps designers construct coherent and revisable frameworks.
 
-```{toctree}
-:maxdepth: 2
-:caption: User Guide
+## User Guide
 
-guide/installation
-guide/usage
-guide/cli-reference
-guide/configuration
-```
+- [Installation](guide/installation.md)
+- [Usage](guide/usage.md)
+- [CLI Reference](guide/cli-reference.md)
+- [Configuration](guide/configuration.md)
 
-```{toctree}
-:maxdepth: 2
-:caption: API Reference
+## API Reference
 
-api/index
-```
+- [API Reference](api/index.md)
 
-```{toctree}
-:maxdepth: 2
-:caption: Developer Internals
+## Developer Internals
 
-internals/index
-```
+- [Internals](internals/index.md)
 
-```{toctree}
-:maxdepth: 2
-:caption: Design
+## Design
 
-design/_index
-```
+- [Design](design/_index.md)
 
-```{toctree}
-:maxdepth: 1
-:caption: Architecture decision template
+## Architecture decision template
 
-adr/adr-template
-```
+- [ADR [00XX]: [TITLE]](adr/adr-template.md)

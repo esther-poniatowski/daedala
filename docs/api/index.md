@@ -1,22 +1,7 @@
+<a id="api-reference"></a>
+
 # API Reference
 
-## Package Overview
-
-```{eval-rst}
-.. automodule:: daedala
-   :members:
-   :undoc-members:
-```
-
-## Modules
-
-<!--
-Add one automodule directive per public module. Example:
-
-```{eval-rst}
-.. automodule:: daedala.core
-   :members:
-   :undoc-members:
-   :show-inheritance:
-```
--->
+* [Top-level](top-level.md)
+  * [daedala](top-level.md#daedala)
+  * [Command Line](top-level.md#module-daedala.cli)
