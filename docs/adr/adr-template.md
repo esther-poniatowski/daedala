@@ -38,8 +38,7 @@
 ## Decision Drivers
 
 > [!check]
-> - Select *a few* decision drivers from the glossary at the end of the document (e.g., modularity,
->   flexibility...). Choose only the most relevant drivers for the current context (maximum 5).
+> - Select *a few* decision drivers from the glossary at the end of the document (e.g., modularity, flexibility...). Choose only the most relevant drivers for the current context (maximum 5).
 > - Do not copy the general definitions from the glossary.
 > - Instead, contextualize each driver based on the specific problem. For each driver, clearly
 >   state the specific conditions that should be satisfied for this decision to be considered
@@ -62,8 +61,7 @@
 >   is minimal yet representative of the option's key concept. Be consistent across the different
 >   options, i.e. implement the same functionality or logic.
 
-1. **[OPTION1]**
-  [...DESCRIPTION...]
+1. **[OPTION1]** [...DESCRIPTION...]
   - [...ASPECT1...]
   - [...ASPECT2...]
 
@@ -71,8 +69,7 @@
 # CODE EXAMPLE
 ```
 
-2. **[OPTION2]**
-  [...DESCRIPTION...]
+2. **[OPTION2]** [...DESCRIPTION...]
   - [...ASPECT1...]
   - [...ASPECT2...]
 
@@ -135,8 +132,7 @@
 > - State the primary reason for the final decision. Avoid generic statements. This justification
 >   should clearly reflect the determinant property that was prioritized.
 > - Optionally, list discarded options with a single compelling reason for rejection.
-> - Finally, provide answers to the question(s) formulated in the Problem Statement section. Ensure
->   these answers directly address the problem without unnecessary elaboration.
+> - Finally, provide answers to the question(s) formulated in the Problem Statement section. Ensure these answers directly address the problem without unnecessary elaboration.
 
 
 ### Decision
@@ -152,8 +148,7 @@
 
 ### Final Answers
 
-1. [QUESTION1]
-   [...ANSWER1...]
+1. [QUESTION1] [...ANSWER1...]
 2. [QUESTION2]:
    [...ANSWER2...]
 
@@ -162,10 +157,8 @@
 ## Implications
 
 > [!check]
-> - Identify specific adjustments needed in the existing codebase that emerge from the decision
->   (e.g. simplifications, refactorings, abstractions).
-> - Outline future constraints or requirements that this decision introduces (e.g. new features
->   required, new dependencies, new design patterns).
+> - Identify specific adjustments needed in the existing codebase that emerge from the decision (e.g. simplifications, refactorings, abstractions).
+> - Outline future constraints or requirements that this decision introduces (e.g. new features required, new dependencies, new design patterns).
 > - Highlight any new challenges or questions that need to be addressed.
 > - If applicable, provide a high-level implementation roadmap listing steps to follow in order to
 >   implement the decision or resolve new issues.
@@ -204,10 +197,8 @@
 
 > [!info]
 > **GLOSSARY - DECISION DRIVERS**
-> - **Modularity**: Code should be structured into self-contained units (functions, classes,
->   modules) that can be composed.
-> - **Reusability**: Code should be generalizable and adaptable in multiple contexts (different
->   parts of the project or future projects) with minimal modification.
+> - **Modularity**: Code should be structured into self-contained units (functions, classes, modules) that can be composed.
+> - **Reusability**: Code should be generalizable and adaptable in multiple contexts (different parts of the project or future projects) with minimal modification.
 > - **Decoupling**: Components should have minimal dependencies on each other.
 > - **Cohesion**: Related functionalities should be grouped together.
 > - **Separation of Concerns (SoC)**: Different functionalities should be isolated and distributed
@@ -240,11 +231,7 @@
 > - **Correctness / Reliability**: Code should produce the expected outputs and fulfill pre-defined
 >   requirements.
 > - **Robustness**: Code should anticipate and handle errors, unexpected inputs and edge cases.
-> - **Testability**: Code should be structured to facilitate automated unit testing, integration
->   testing, and debugging.
-> - **Performance / Efficiency**: The implementation should be optimized for resource consumption
->   (processor time, memory space, network bandwidth), avoiding unnecessary overhead.
-> - **Scalability**: The design should accommodate growth data volume, user load, or computational
->   complexity without performance degradation.
-> - **Portability**: Code should run reliably across different hardware and operating system
->   environments with minimal changes.
+> - **Testability**: Code should be structured to facilitate automated unit testing, integration testing, and debugging.
+> - **Performance / Efficiency**: The implementation should be optimized for resource consumption (processor time, memory space, network bandwidth), avoiding unnecessary overhead.
+> - **Scalability**: The design should accommodate growth data volume, user load, or computational complexity without performance degradation.
+> - **Portability**: Code should run reliably across different hardware and operating system environments with minimal changes.

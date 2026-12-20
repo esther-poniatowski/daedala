@@ -32,19 +32,13 @@ reuse a name reserved below. Each rule below states the principle that selects i
 | 2 | The command line or the configuration is wrong. |
 | 3 | The environment prevented the command: an unreachable service, a missing prerequisite, a held lock. |
 
-A tool may give a status above 3 to a failure of its own, such as a held lock or an internal error,
-and its documentation lists each such status.
+A tool may give a status above 3 to a failure of its own, such as a held lock or an internal error, and its documentation lists each such status.
 
-*Principle.* A script must tell a command to correct (status 2) from an environment to repair
-before a new attempt (status 3). A declined confirmation leaves the requested action undone, so a
-command chained after it with `&&` must not run.
+*Principle.* A script must tell a command to correct (status 2) from an environment to repair before a new attempt (status 3). A declined confirmation leaves the requested action undone, so a command chained after it with `&&` must not run.
 
 ## Root and Configuration File
 
-A tool resolves its root and locates its configuration file through
-[Hodegos](https://github.com/esther-poniatowski/hodegos). The
-[specification of Hodegos](https://github.com/esther-poniatowski/hodegos/blob/main/docs/specification.md)
-fixes three rules:
+A tool resolves its root and locates its configuration file through [Hodegos](https://github.com/esther-poniatowski/hodegos). The [specification of Hodegos](https://github.com/esther-poniatowski/hodegos/blob/main/docs/specification.md) fixes three rules:
 
 - the order of the sources of the root;
 - the places of the configuration file: the root, `.config/` and `config/`;
@@ -58,12 +52,9 @@ A tool declares its convention once, in its own code:
 - the extensions of its file;
 - whether it stacks one file per folder.
 
-Hodegos leaves one rule to the tool. Without any configuration file, the tool runs on its built-in
-defaults, unless it needs a value that no default supplies. A file named by `--config` and absent is
-an error.
+Hodegos leaves one rule to the tool. Without any configuration file, the tool runs on its built-in defaults, unless it needs a value that no default supplies. A file named by `--config` and absent is an error.
 
-*Principle.* One implementation of the discovery, with its conformance cases, keeps every tool
-consistent, where a rule restated in each tool drifts.
+*Principle.* One implementation of the discovery, with its conformance cases, keeps every tool consistent, where a rule restated in each tool drifts.
 
 ## File Formats
 
@@ -85,8 +76,7 @@ _schema: ktisma:configuration@2
   SARIF, or `$schema` in a JSON Schema document. A field that distinguishes the variants of one
   format, such as `kind`, is kept beside `_schema`.
 
-*Principle.* The identifier states the format from the content of the file, so a reader identifies
-the file wherever it sits, and a tool rejects the file of another tool by its type.
+*Principle.* The identifier states the format from the content of the file, so a reader identifies the file wherever it sits, and a tool rejects the file of another tool by its type.
 
 ## Paths
 
@@ -113,17 +103,14 @@ work. A command run by a script must never wait for an answer that no one will g
 
 ## Generated Files
 
-A tool writes two kinds of file that no researcher authors, and gives each kind its own folder
-below the root:
+A tool writes two kinds of file that no researcher authors, and gives each kind its own folder below the root:
 
 | Kind | Examples | Default folder |
 | --- | --- | --- |
 | Result, read by the researcher or by continuous integration | report, check log, built document | `build/<tool>/` |
 | State, read by the tool alone | cache, fetched copy, lock, transaction journal, backup | `.<tool>/` |
 
-- **Configuration.** The configuration file of the tool can change each default folder, and an
-  option of the command line may override it. A folder written in the configuration file is
-  relative to the root, as every path of that file.
+- **Configuration.** The configuration file of the tool can change each default folder, and an option of the command line may override it. A folder written in the configuration file is relative to the root, as every path of that file.
 - **Ignore rules.** A repository excludes `build/` and each `.<tool>/` from version control.
 
 *Exceptions.* Four constructions keep another place:

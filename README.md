@@ -86,8 +86,7 @@ The [contribution guidelines](CONTRIBUTING.md) describe the development workflow
 
 **Author**: @esther-poniatowski
 
-For academic use, the GitHub "Cite this repository" feature generates citations in
-various formats. The [citation metadata](CITATION.cff) file is also available.
+For academic use, the GitHub "Cite this repository" feature generates citations in various formats. The [citation metadata](CITATION.cff) file is also available.
 
 ### Third-Party Dependencies
 

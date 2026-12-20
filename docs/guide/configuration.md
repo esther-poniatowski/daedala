@@ -4,8 +4,7 @@ Users cannot configure the initialized scaffold at runtime. Files under the dire
 
 ## Config Directory
 
-The `config/` directory holds tool and linter configurations, not application
-settings.
+The `config/` directory holds tool and linter configurations, not application settings.
 
 ### `config/tools/`
 
