@@ -8,17 +8,13 @@
         "type": "tabs",
         "children": [
           {
-            "id": "8101122cdc997c49",
+            "id": "b9a25136eb94ad4e",
             "type": "leaf",
             "state": {
-              "type": "markdown",
-              "state": {
-                "file": "docs/internals/cli-conventions.md",
-                "mode": "source",
-                "source": false
-              },
+              "type": "empty",
+              "state": {},
               "icon": "lucide-file",
-              "title": "cli-conventions"
+              "title": "New tab"
             }
           }
         ]
@@ -55,7 +51,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "thing",
+                "query": "wrong",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -79,8 +75,7 @@
               "title": "Bookmarks"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "horizontal",
@@ -100,7 +95,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "docs/internals/cli-conventions.md",
+                "file": "docs/guide/framework-design-overview.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -119,7 +114,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "docs/internals/cli-conventions.md",
+                "file": "docs/guide/framework-design-overview.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
@@ -162,7 +157,6 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "docs/internals/cli-conventions.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -189,27 +183,43 @@
       "bases:Create new base": false
     }
   },
-  "active": "8101122cdc997c49",
+  "active": "b9a25136eb94ad4e",
   "lastOpenFiles": [
+    "docs/references/goal-oriented-requirements-engineering.md",
+    "docs/design/_decisions/inherited-corpus-retirement.md",
+    "docs/design/_decisions/reconstruction-workspace.md",
+    "docs/design/_decisions/_index.md",
+    "docs/design/_decisions",
+    "docs/design/validation/_index.md",
+    "docs/design/validation",
+    "docs/design/specification/_index.md",
+    "docs/design/specification",
+    "docs/design/synthesis/_index.md",
+    "docs/design/synthesis",
+    "docs/design/references/_index.md",
+    "docs/design/references",
+    "docs/design/requirements/_index.md",
+    "docs/design/requirements",
+    "docs/design/_index.md",
+    "docs/design",
     "docs/guide/framework-design-overview.md",
-    "docs/guide/_index.md",
-    "README.md",
-    "docs/guide/framework-design-tutorial.md",
-    "optimization.tmp/known-failure.md",
-    "CONTRIBUTING.md",
-    "CHANGELOG.md",
-    "docs/guide/usage.md",
-    "docs/references/systematic-review-search-strategies.md",
-    "docs/references/design-science-research.md",
-    "docs/methodology/discovery-control.md",
-    "docs/guide/installation.md",
-    "docs/guide/configuration.md",
-    "docs/guide/cli-reference.md",
+    "docs/guide/framework-design-procedure.md",
     "docs/methodology/_index.md",
-    "docs/methodology/construction-routes.md",
-    "docs/methodology/lifecycle.md",
-    "docs/methodology/conceptual-kernel.md",
-    "docs/methodology/obligation-graph.md",
-    "tutorial.pdf"
+    "docs/methodology/framing-record-provenance.md",
+    "docs/methodology/framing-and-requirements.md",
+    "docs/internals/architecture.md",
+    "docs/methodology/glossary.md",
+    "docs/references/_index.md",
+    "docs/references/competency-questions.md",
+    "docs/contributions/frame-governed-design-situations.md",
+    "docs/contributions/test-realist-categories.md",
+    "docs/contributions/represent-plan-execution.md",
+    "docs/contributions/represent-artifact-provenance.md",
+    "docs/contributions/describe-resource-metadata.md",
+    "docs/contributions/assemble-situated-methods.md",
+    "docs/contributions/compare-feasible-routes.md",
+    "docs/contributions",
+    "build/codex-daedala-prose",
+    "build"
   ]
 }
